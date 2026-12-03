@@ -2,6 +2,12 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
+## Prepared installer — 0.2.39
+
+[0.2.39 — Deactivated-key popup, period-end cancellation and same-plan reactivation](releases/v0.2.39.md) · **Prepared unsigned early-access installer** · [Verification](docs/RELEASE_0_2_39_STATUS.md)
+
+Automatically deactivates keys when a canceled billing period ends and pops up a dedicated **License key deactivated** dialog to re-verify a reactivated key (reactivated strictly on its original plan and monthly/yearly cycle via the buyer management link) or enter a new valid license key.
+
 ## Prepared installer — 0.2.38
 
 [0.2.38 — 3-day hardware-locked free trial and inline activation](releases/v0.2.38.md) · **Prepared unsigned early-access installer** · [Verification](docs/RELEASE_0_2_38_STATUS.md)

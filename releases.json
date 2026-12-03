@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.38",
+  "latestBuiltVersion": "0.2.39",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.39",
+      "recordDate": "2026-12-03",
+      "title": "Deactivated-key popup, period-end cancellation and same-plan reactivation",
+      "status": "prepared",
+      "buildState": "built",
+      "notes": "releases/v0.2.39.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.39_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.39/I.M.P.E.R.I.U.M_0.2.39_x64-setup.exe",
+          "bytes": 34510812,
+          "sha256": "9edb3fe8be13d5426a5d4dba7a81d0696492be5c2ac8bcf1fcfe5d1d696b3673",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_39_STATUS.md",
+            "summary": "New PCs open immediately with a one-time 3-day (72-hour) hardware-locked free trial verified online against www.imperium589.world, then require an active subscription key. Canceled renewals stay active through the paid period and deactivate automatically at period end, displaying a License key deactivated popup to re-verify a reactivated key or enter a new valid key. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.38",
       "recordDate": "2026-12-03",
