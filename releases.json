@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.36",
+  "latestBuiltVersion": "0.2.37",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.37",
+      "recordDate": "2026-12-03",
+      "title": "Activation email, key binding and 7-day transfer lock",
+      "status": "prepared",
+      "buildState": "built",
+      "notes": "releases/v0.2.37.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.37_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.37/I.M.P.E.R.I.U.M_0.2.37_x64-setup.exe",
+          "bytes": 34536598,
+          "sha256": "e2587beb8b1cbbab35a7f0b5c6d13b179b04d74caacb8a7b702f299863cc6f08",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_37_STATUS.md",
+            "summary": "Requires both your activation email and license key on first launch. Keys bind to the first-linked email and one active PC, with in-app unlinking and a 7-day transfer cooldown after moving to a new PC. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.36",
       "recordDate": "2026-11-23",

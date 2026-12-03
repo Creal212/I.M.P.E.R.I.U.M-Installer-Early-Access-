@@ -2,6 +2,12 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
+## Prepared installer — 0.2.37
+
+[0.2.37 — Activation email, key binding and 7-day transfer lock](releases/v0.2.37.md) · **Prepared unsigned early-access installer** · [Verification](docs/RELEASE_0_2_37_STATUS.md)
+
+Requires both an activation email address and license key on first launch, binds each key to its first-linked email and one active PC, and supports in-app PC unlinking with a 7-day cooldown after moving to a new computer.
+
 ## Latest published installer — 0.2.36
 
 [0.2.36 — Keys activate on the Imperium site and stay on this PC](releases/v0.2.36.md) · **Published unsigned early-access installer** · [Downloads](docs/DOWNLOADS.md)
