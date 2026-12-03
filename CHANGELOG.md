@@ -2,6 +2,12 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
+## Prepared installer — 0.2.38
+
+[0.2.38 — 3-day hardware-locked free trial and inline activation](releases/v0.2.38.md) · **Prepared unsigned early-access installer** · [Verification](docs/RELEASE_0_2_38_STATUS.md)
+
+New PCs open immediately with a one-time 3-day (72-hour) hardware-locked free trial verified online against www.imperium589.world, then lock and require an activation email address and license key. Settings → Application → About us & updates displays trial status with inline key activation.
+
 ## Prepared installer — 0.2.37
 
 [0.2.37 — Activation email, key binding and 7-day transfer lock](releases/v0.2.37.md) · **Prepared unsigned early-access installer** · [Verification](docs/RELEASE_0_2_37_STATUS.md)
