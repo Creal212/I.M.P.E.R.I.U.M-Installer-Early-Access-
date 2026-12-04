@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.39",
+  "latestBuiltVersion": "0.2.40",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.40",
+      "recordDate": "2026-12-04",
+      "title": "Agent 589 Vulkan models, multi-provider parity, Clone builder tools and Main test runner",
+      "status": "published",
+      "buildState": "built",
+      "notes": "releases/v0.2.40.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.40_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.40/I.M.P.E.R.I.U.M_0.2.40_x64-setup.exe",
+          "bytes": 34694483,
+          "sha256": "4a5d37d4fd0ecc47d3736dbc739b1636d91aacdbf09c14d2ec68cdb86aba0d23",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_40_STATUS.md",
+            "summary": "Ships the four-tier Agent 589 local AI lineup (Mini, Agent 589, Pro, Max) with automatic Vulkan GPU acceleration and CPU fallback plus 32K to 64K q8_0 contexts, Google Gemini CLI subscription sign-in, built-in Perplexity API support, Studio multi-provider parity with grouped Open Source Models, Cursor-grade Clone agent editing and confined command tooling with pure-Rust patch fallbacks, and a human-only Zero-Trust Test in Main runner with host-side secret scrubbing. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.39",
       "recordDate": "2026-12-03",

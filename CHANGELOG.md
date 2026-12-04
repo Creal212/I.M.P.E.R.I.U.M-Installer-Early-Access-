@@ -2,6 +2,12 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
+## Latest published installer — 0.2.40
+
+[0.2.40 — Agent 589 Vulkan models, multi-provider parity, Clone builder tools and Main test runner](releases/v0.2.40.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_40_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
+
+Overhauls the four optional Agent 589 local AI tiers (`Mini`, `Agent 589`, `Pro`, `Max`) with automatic Vulkan GPU acceleration and CPU fallback plus 32K–64K `q8_0` contexts, adds Google Gemini CLI sign-in (`gemini` and `agy`) and built-in Perplexity API support, brings multi-provider and grouped Open Source Models selection to Studio, upgrades Clone agent editing and confined command tooling with pure-Rust patch fallbacks, and adds a human-only Zero-Trust **Test in Main** runner with host-side `.env` secret scrubbing.
+
 ## Prepared installer — 0.2.39
 
 [0.2.39 — Deactivated-key popup, period-end cancellation and same-plan reactivation](releases/v0.2.39.md) · **Prepared unsigned early-access installer** · [Verification](docs/RELEASE_0_2_39_STATUS.md)
@@ -20,7 +26,7 @@ New PCs open immediately with a one-time 3-day (72-hour) hardware-locked free tr
 
 Requires both an activation email address and license key on first launch, binds each key to its first-linked email and one active PC, and supports in-app PC unlinking with a 7-day cooldown after moving to a new computer.
 
-## Latest published installer — 0.2.36
+## Previous published installer — 0.2.36
 
 [0.2.36 — Keys activate on the Imperium site and stay on this PC](releases/v0.2.36.md) · **Published unsigned early-access installer** · [Downloads](docs/DOWNLOADS.md)
 

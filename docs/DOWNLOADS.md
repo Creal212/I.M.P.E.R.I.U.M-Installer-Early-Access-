@@ -1,6 +1,6 @@
-# Latest installer and verification — 0.2.34
+# Latest installer and verification — 0.2.40
 
-The current installer is **0.2.34**. It is delivered from [imperium589.world](https://www.imperium589.world/#downloads) after a paid license checkout. [Changes](../releases/v0.2.34.md). Earlier installers remain recorded and are not the current download. Compare a received file with the complete checksum below.
+The current installer is **0.2.40**. It is delivered from [imperium589.world](https://www.imperium589.world/#downloads) and the official GitHub Release (`v0.2.40`). [Changes](../releases/v0.2.40.md). Earlier installers remain recorded and are not the current download. Compare a received file with the complete checksum below.
 
 Only attached official release assets are app packages. This release is unsigned and uses manual installation and updates. Repository/source archives are not the application.
 
@@ -41,13 +41,13 @@ The new app protects saved provider-store master keys with current-user Windows 
 
 | Field | Verified value |
 | --- | --- |
-| Filename | `I.M.P.E.R.I.U.M_0.2.34_x64-setup.exe` |
-| Size | 34,492,103 |
-| SHA-256 | `11544e74d6ef56d5aecec7a03bc91c3ed46d608a234f1a39dc0aaf0695896345` |
-| App version | 0.2.34 |
+| Filename | `I.M.P.E.R.I.U.M_0.2.40_x64-setup.exe` |
+| Size | 34,694,483 |
+| SHA-256 | `4a5d37d4fd0ecc47d3736dbc739b1636d91aacdbf09c14d2ec68cdb86aba0d23` |
+| App version | 0.2.40 |
 | Installer / app Authenticode | NotSigned / NotSigned |
 
-The local 44-stage release regression passed before this package was bundled. Fresh-device installation and real-data upgrade were not run. [Read the scoped evidence](RELEASE_0_2_34_STATUS.md). No new portable version is implied.
+The local 44-stage release regression passed before this package was bundled. Fresh-device installation and real-data upgrade were not run. [Read the scoped evidence](RELEASE_0_2_40_STATUS.md). No new portable version is implied.
 
 Use PowerShell `Get-FileHash -Algorithm SHA256 -LiteralPath "path-to-downloaded-installer.exe"` and compare the complete hash. Save work, close the app and keep backups. Keep Windows protection enabled. Real-data upgrade and separate-device installation remain unverified here.
 
