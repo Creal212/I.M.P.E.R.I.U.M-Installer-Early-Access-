@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.41",
+  "latestBuiltVersion": "0.2.42",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.42",
+      "recordDate": "2026-12-04",
+      "title": "Google sign-in window, Vulkan GPU auto-upgrade, and UI polish",
+      "status": "published",
+      "buildState": "built",
+      "notes": "releases/v0.2.42.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.42_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.42/I.M.P.E.R.I.U.M_0.2.42_x64-setup.exe",
+          "bytes": 34664640,
+          "sha256": "ef4606363e01c75ce5729e0c1b378ec840654a03d304670587f2b2c7b04a57e5",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_42_STATUS.md",
+            "summary": "Adds a visible Google sign-in window, no-browser code mode, and account switcher for Google Gemini CLI and Google Antigravity, fixes Workspace Gemini CLI detection with single-flight cached probing and profile deduplication, automatically upgrades Agent 589 local models onto the Vulkan GPU engine on Start with faster repacked CPU fallback kernels, moves the background progress toast to the title bar, improves alert contrast across themes, and removes artificial dashes across the desktop app. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.41",
       "recordDate": "2026-12-04",

@@ -2,7 +2,13 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
-## Latest published installer — 0.2.41
+## Latest published installer: 0.2.42
+
+[0.2.42: Google sign-in window, Vulkan GPU auto-upgrade, and UI polish](releases/v0.2.42.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_42_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
+
+Adds a visible Google sign-in window, no-browser code mode, and account switcher for Google Gemini CLI and Google Antigravity (`agy`), fixes Workspace Gemini CLI detection with single-flight cached probing and profile deduplication, automatically upgrades Agent 589 local models onto the Vulkan GPU engine on Start (with faster repacked CPU fallback kernels), moves the background progress indicator into the top title bar, improves alert contrast across light and dark themes, and removes artificial em-dashes and en-dashes across the desktop app.
+
+## Previous published installer: 0.2.41
 
 [0.2.41 — One-click Download & update installer flow](releases/v0.2.41.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_41_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
 

@@ -1,10 +1,10 @@
 {
   "version": "pawprints-seal-v2",
-  "contentSha256": "10050d05b15d52863fc9e3a8bd5a79e7837a9769faa66f37e7d72917ab8c4bec",
+  "contentSha256": "e8683758fde087cf4d56fa34b3a16def0ac0833a1d0ed80c6b4c574904153794",
   "path": "docs/DOWNLOADS.md",
   "signer": "MCowBQYDK2VwAyEABYmt8OOw1gzfyd5SyEOLktNY2oXLD6ybIvEUKfVlOFY",
   "displayMark": "Creal589",
-  "createdAt": "2026-12-04T17:17:01.776Z",
+  "createdAt": "2026-12-04T19:15:53.381Z",
   "repoScope": "creal212/i.m.p.e.r.i.u.m-installer-early-access-",
-  "signature": "fwaojeTo9fG5dRQWTJ3pjUJAWdD7gn56Ua5uQE2vgGsozbLbDQhey9trQKApZCK5C--2ol7HUKfo6S-LgxVKAA"
+  "signature": "0vUpHT41F92xSZA1abST6PefeLiU0ZS-BepxZ3fd3WQtD--0z4QiyYMgtn5EcE_jp-FYzlGd623SZT8WbCyDCQ"
 }

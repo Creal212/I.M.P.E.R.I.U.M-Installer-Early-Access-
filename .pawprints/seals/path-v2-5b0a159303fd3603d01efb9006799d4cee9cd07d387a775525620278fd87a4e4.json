@@ -1,0 +1,10 @@
+{
+  "version": "pawprints-seal-v2",
+  "contentSha256": "a2fd2ac988b940e1c9aea11f776e8e72c616035a6842bd4b1a5295b15871479f",
+  "path": "docs/RELEASE_0_2_42_STATUS.md",
+  "signer": "MCowBQYDK2VwAyEABYmt8OOw1gzfyd5SyEOLktNY2oXLD6ybIvEUKfVlOFY",
+  "displayMark": "Creal589",
+  "createdAt": "2026-12-04T19:15:53.386Z",
+  "repoScope": "creal212/i.m.p.e.r.i.u.m-installer-early-access-",
+  "signature": "Yd5KTyRtFZ_COJdyWplC_AjQIcA7vCDCCmeynxJVKBzZ0gG0n40nvZqui98vNzfZlUBEyfsBQJmuj_z28WuiBw"
+}
