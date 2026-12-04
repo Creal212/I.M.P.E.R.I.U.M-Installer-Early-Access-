@@ -2,7 +2,13 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
-## Latest published installer — 0.2.40
+## Latest published installer — 0.2.41
+
+[0.2.41 — One-click Download & update installer flow](releases/v0.2.41.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_41_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
+
+Adds a primary **Download & update** option in **Settings → Application → About us & updates** alongside **Download verified installer** that saves the verified installer directly into the user's `Downloads` folder (without clobbering existing files), launches the passive NSIS updating installer, closes IMPERIUM cleanly with a 3-second graceful exit wait in setup, and automatically relaunches the updated app.
+
+## Previous published installer — 0.2.40
 
 [0.2.40 — Agent 589 Vulkan models, multi-provider parity, Clone builder tools and Main test runner](releases/v0.2.40.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_40_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
 

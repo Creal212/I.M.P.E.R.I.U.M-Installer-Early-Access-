@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.40",
+  "latestBuiltVersion": "0.2.41",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.41",
+      "recordDate": "2026-12-04",
+      "title": "One-click Download and update installer flow",
+      "status": "published",
+      "buildState": "built",
+      "notes": "releases/v0.2.41.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.41_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.41/I.M.P.E.R.I.U.M_0.2.41_x64-setup.exe",
+          "bytes": 34661081,
+          "sha256": "e0972622dae13ebbd9e9eef5c0761a1a5ce3ffdef5979b6f835531fb688fda18",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_41_STATUS.md",
+            "summary": "Adds a one-click Download and update action in Version and updates alongside Download verified installer. Downloads directly to the user Downloads folder without clobbering existing files, re-verifies SHA-256 and byte count on disk, stops owned background runtimes, starts the passive NSIS updating installer with a 3-second graceful app-exit wait, closes IMPERIUM cleanly, and relaunches automatically after upgrade. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.40",
       "recordDate": "2026-12-04",
