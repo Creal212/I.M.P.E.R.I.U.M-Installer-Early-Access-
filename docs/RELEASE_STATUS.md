@@ -1,93 +1,87 @@
 # Release status
 
-## Latest installer — 0.2.34
+## Latest installer: 0.2.43
 
-**Published unsigned early access.** The installed app asks for a purchased license key before it will run, and the license service binds that key to the PC's Windows machine id. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_34_STATUS.md) · [Download](DOWNLOADS.md).
+**Published unsigned early access.** Completes a two-pass full-platform security, reliability, and UX sweep across all crates and desktop surfaces: adds host-authorized secondary window creation with split capabilities, removes legacy `queue_apply` bypasses and client-supplied orchestration capability overrides, hardens Clone command and Test in Main isolation while preserving toolchain caches, fixes Windows npm CLI launch for Gemini, Grok, and Claude CLIs, fixes Perplexity and custom API-key auth plus LM Studio VLM discovery, adds Vulkan VRAM-aware admission with post-stop GPU cache invalidation and cancellable startup, adds Codex 401 OAuth auto-refresh, hardens patch validation and pure-Rust patching, fixes interactive PTY prompt delivery and Windows case-only renames, and hardens one-click Download & update with private staging and a 10-second passive exit wait. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_43_STATUS.md) · [Download](DOWNLOADS.md).
 
-## Historical installer — 0.2.33
+## Historical installer: 0.2.42
 
-**Published unsigned early access.** Windows user-bound DPAPI provider-key protection, atomic fail-closed storage and dependency security updates. The final-source 44-stage gate passed 1,271 tests plus TypeScript and synthetic lifecycle checks; package and public download identities were verified. [Exact evidence and limits](RELEASE_0_2_33_STATUS.md) · [Download](DOWNLOADS.md). This build does not include the license gate. Existing keys migrate on first access; older versions cannot read the protected format. Real-data upgrades and fresh-device installation remain unqualified.
+**Published unsigned early access.** Adds a visible Google sign-in window, no-browser code mode, and account switcher for Google Gemini CLI and Google Antigravity (`agy`), fixes Workspace Gemini CLI detection with single-flight cached probing and profile deduplication, automatically upgrades Agent 589 local models onto the Vulkan GPU engine on Start with faster repacked CPU fallback kernels, moves the background progress toast to the top title bar, improves alert contrast across themes, and removes artificial dashes across the desktop app. Includes one-click Download & update, the four-tier Agent 589 Vulkan lineup, and the 3-day hardware-locked free trial. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_42_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.32
+## Historical installer: 0.2.41
 
-**Published unsigned early access.** Seven settings chapters, consolidated Agent 589 Local AI and Companion pages, preserved destinations/preferences and palette-aware keyboard focus. Existing theme cards and verified manual update saving remain. The full final-source 43-stage gate passed 1257 tests plus TypeScript and disposable lifecycle checks; exact extraction and public byte/hash identity passed. [Exact evidence and limits](RELEASE_0_2_32_STATUS.md) · [Download](DOWNLOADS.md). No new network recipient, model permission, live-provider qualification or clean-device certification.
+**Published unsigned early access.** Adds one-click **Download & update** in Settings → Application → About us & updates alongside **Download verified installer**, writing verified installers to the Windows Downloads folder without clobbering existing files, closing Imperium cleanly with a 3-second graceful exit wait in setup, and relaunching automatically after upgrade. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_41_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.31
+## Historical installer: 0.2.40
 
-**Published unsigned early access.** Official stable release discovery, optional launch checking with saved opt-out, actionable errors/retry and reviewed-offer-bound manual installer saving. No automatic setup execution. The full final-source 43-stage gate passed 1215 tests plus TypeScript and disposable lifecycle checks; exact extraction, native public HTTP qualification and public byte/hash identity passed. [Exact evidence and limits](RELEASE_0_2_31_STATUS.md) · [Download](DOWNLOADS.md). Older clients require one manual bootstrap. No new live-provider, model-quality or clean-device qualification is claimed.
+**Published unsigned early access.** Overhauls the four optional Agent 589 local AI tiers (Mini, Agent 589, Pro, Max) with automatic Vulkan GPU acceleration and CPU fallback plus 32K to 64K `q8_0` contexts, adds Google Gemini CLI sign-in and Perplexity Sonar API support, brings multi-provider parity and grouped Open Source Models to Studio, upgrades Clone agent editing/command tooling with pure-Rust patch fallbacks, and adds a human-only Zero-Trust Test in Main runner with `.env` secret scrubbing. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_40_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.30
+## Prepared installers: 0.2.37 through 0.2.39
 
-**Published unsigned early access.** Book Cream and Book White notebook appearance, solid high-contrast editor/terminal surfaces, original reserved technical marginalia and preservation of explicit saved/System choices. The full final-source 41-stage gate passed 1178 tests plus TypeScript and installer lifecycle checks; exact extraction and public byte/hash identity passed. [Exact evidence and limits](RELEASE_0_2_30_STATUS.md) · [Download](DOWNLOADS.md). No new live-provider, model-quality or fresh-device qualification is claimed.
+**Prepared unsigned early-access checkpoints (superseded by 0.2.40+).** Added activation email + key binding with 7-day transfer cooldown (0.2.37), the one-time 3-day hardware-locked free trial with inline activation (0.2.38), and period-end cancellation with the deactivated-key popup and same-plan reactivation (0.2.39). See [0.2.37](RELEASE_0_2_37_STATUS.md), [0.2.38](RELEASE_0_2_38_STATUS.md), and [0.2.39](RELEASE_0_2_39_STATUS.md).
 
-## Historical installer — 0.2.29
+## Historical installer: 0.2.36
 
-**Published unsigned early access.** Theme-aware Axiom branding and the preserved helmet outline, migrated logo preferences, shared character insignia, Axiom publisher identity and four bundled offline policy documents. The full final-source 41-stage gate passed 865 tests plus TypeScript and installer lifecycle checks; exact extraction and public byte/hash identity passed. [Exact evidence and limits](RELEASE_0_2_29_STATUS.md) · [Download](DOWNLOADS.md). No new live-provider, model-quality or fresh-device qualification is claimed.
+**Published unsigned early access.** License keys activate with the Imperium website and stay on the activated PC through updates; keys bound to another PC or from refunded/disputed purchases are refused. The 44-stage release regression passed before bundling. [Exact evidence and limits](RELEASE_0_2_36_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.28
+## Historical installer: 0.2.35
 
-**Published unsigned early access.** Clearer task controls, retained steering context and more reliable conversational turns across Workspace, Studio and Blueprint. [Exact evidence and limits](RELEASE_0_2_28_STATUS.md) · [Download](DOWNLOADS.md). Source checks use model-free fixtures; they do not establish fresh-device behavior or universal model quality.
+**Published unsigned early access.** Shows the saved PC license key in Application settings. The 44-stage release regression passed before bundling. [Exact evidence and limits](RELEASE_0_2_35_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.27
+## Historical installer: 0.2.34
 
-**Published unsigned early access.** Repairable clone registration, current-RAM startup guidance, shared project/artifact image inspection and release regression protection. [Exact evidence and limits](RELEASE_0_2_27_STATUS.md) · [Download](DOWNLOADS.md). Source checks use model-free fixtures; they do not establish fresh-device behavior or universal model quality.
+**Published unsigned early access.** Introduced the PC-bound license gate prior to the 3-day free trial model introduced in 0.2.38. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_34_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.26
+## Historical installer: 0.2.33
 
-**Published unsigned early access.** In-zone build tools, supported selected-provider cloud media, independent Studio session policy and improved guide surfaces. [Exact evidence and limits](RELEASE_0_2_26_STATUS.md) · [Download](DOWNLOADS.md). One real Codex image and one real Astra file task passed; API/video protocol fixtures do not certify every account. Fresh-device and real-data upgrades remain untested.
+**Published unsigned early access.** Windows user-bound DPAPI provider-key protection, atomic fail-closed storage and dependency security updates. The final-source 44-stage gate passed 1,271 tests plus TypeScript and synthetic lifecycle checks; package and public download identities were verified. [Exact evidence and limits](RELEASE_0_2_33_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md). This build does not include the license gate. Existing keys migrate on first access; older versions cannot read the protected format. Real-data upgrades and fresh-device installation remain unqualified.
 
-## Historical installer — 0.2.25
+## Historical installer: 0.2.32
 
-**Published unsigned early access.** The manual-update installer includes eight coordinated palettes, animated Home artwork, a configurable local Agent 589 companion, Meet the developer portrait asides, and restoration of three narrowly scoped desktop command grants. Model downloads remain optional. Focused source/UI checks, exact package extraction, resource inventory, version and public-download identity verification passed. The release remains unsigned and uses manual updates. [0.2.25 evidence](RELEASE_0_2_25_STATUS.md) · [Download status](DOWNLOADS.md).
+**Published unsigned early access.** Seven settings chapters, consolidated Agent 589 Local AI and Companion pages, preserved destinations/preferences and palette-aware keyboard focus. The full final-source 43-stage gate passed 1,257 tests plus TypeScript and disposable lifecycle checks; exact extraction and public byte/hash identity passed. [Exact evidence and limits](RELEASE_0_2_32_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-Existing broader-suite failures remain documented; fresh-device installation, real-data upgrades and native/imported-model quality were not evaluated in this interface release. The shared security boundaries and confirmation requirements remain in place.
+## Historical installer: 0.2.31
 
-Recorded **2026-09-27**.
+**Published unsigned early access.** Official stable release discovery, optional launch checking with saved opt-out, actionable errors/retry and reviewed-offer-bound manual installer saving. The full final-source 43-stage gate passed 1,215 tests plus TypeScript and disposable lifecycle checks. [Exact evidence and limits](RELEASE_0_2_31_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.24
+## Historical installer: 0.2.30
 
-The published 0.2.24 package fixes Workspace Agent activity bottom-panel scrolling. Its exact original identity and scoped verification remain preserved. [Original verification](RELEASE_0_2_24_STATUS.md) · [Archived download](INSTALLER_ARCHIVE.md).
+**Published unsigned early access.** Book Cream and Book White notebook appearance, solid high-contrast editor/terminal surfaces, original reserved technical marginalia and preservation of explicit saved/System choices. The full final-source 41-stage gate passed 1,178 tests plus TypeScript and installer lifecycle checks. [Exact evidence and limits](RELEASE_0_2_30_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installers — 0.2.20 through 0.2.23
+## Historical installer: 0.2.29
 
-Clone editing, write-lease synchronization and Keep/Revert changes retain their versioned notes and package identities in [Historical installers](INSTALLER_ARCHIVE.md). None is relabeled as a later release.
+**Published unsigned early access.** Theme-aware Axiom branding and the preserved helmet outline, migrated logo preferences, shared character insignia, Axiom publisher identity and four bundled offline policy documents. The full final-source 41-stage gate passed 865 tests plus TypeScript and installer lifecycle checks. [Exact evidence and limits](RELEASE_0_2_29_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-## Historical installer — 0.2.19
+## Historical installer: 0.2.28
 
-Exact installer extraction, version, resource inventory and release verification passed. The packaged app stayed responsive to Windows input-idle checks during a 15-second isolated process smoke, without automatic native setup, model processes or integrity failure receipts; this was not a full UI or physical-device installation test. Final targeted checks passed: 123 Rust regressions, 122 UI tests and TypeScript. Synthetic NSIS lifecycle checks preserved five project/settings/history/model sentinels. Live Codex requests produced readable greetings and capabilities, a typed clarification, a small Python candidate whose reviewed tests passed, a decoded Workspace PNG and cited web search plus readable HTTPS fetch. Tests used disposable data, preserved outside-file canaries and did not alter real provider permissions. Other providers have protocol fixtures, not universal live certification; native model quality and separate-device installation remain unqualified. [Evidence](RELEASE_0_2_19_STATUS.md) · [Download](DOWNLOADS.md). All native models are optional Settings downloads.
+**Published unsigned early access.** Clearer task controls, retained steering context and more reliable conversational turns across Workspace, Studio and Blueprint. [Exact evidence and limits](RELEASE_0_2_28_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-Recorded **2026-09-24**.
+## Historical installer: 0.2.27
 
-## Historical installer — 0.2.18
+**Published unsigned early access.** Repairable clone registration, current-RAM startup guidance, shared project/artifact image inspection and release regression protection. [Exact evidence and limits](RELEASE_0_2_27_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-The unsigned manual early-access installer includes restored Granite Lite and shared harness/setup changes. Exact local/extracted inventory and remote-download identity passed. Desktop and installer lifecycle checks were scoped; model quality is not qualified and fresh-device installation remains not run. [Exact evidence](RELEASE_0_2_18_STATUS.md) · [Download](DOWNLOADS.md).
+## Historical installer: 0.2.26
 
-## Historical installer — 0.2.17
+**Published unsigned early access.** In-zone build tools, supported selected-provider cloud media, independent Studio session policy and improved guide surfaces. [Exact evidence and limits](RELEASE_0_2_26_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-The Windows x64 **0.2.17 installer** passed its local build and release validation of 130 embedded interface assets and 14 bundled resources. The declared payload members separately passed exact extracted-inventory verification. A fresh-profile process check reached input-idle readiness and stayed running for 15 seconds without integrity/startup errors or automatic model startup. The package is unsigned and uses manual early-access installation/updates. Read its [archived identity](INSTALLER_ARCHIVE.md) and [scoped verification record](RELEASE_0_2_17_STATUS.md). Public GitHub upload sizes and SHA-256 digests match the verified local files.
+## Historical installer: 0.2.25
 
-## Historical installer — 0.2.15
+**Published unsigned early access.** Eight coordinated palettes, animated Home artwork, configurable local Agent 589 companion, portrait asides, and restoration of three narrowly scoped desktop command grants. [0.2.25 evidence](RELEASE_0_2_25_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
-The Windows x64 **0.2.15 installer** is retained in [Historical installers](INSTALLER_ARCHIVE.md), with its original bytes and qualifications. It is unsigned and uses manual early-access installation/updates.
+## Historical installers: 0.2.15 through 0.2.24
 
-Retained local checks covered 130 UI assets and 14 resources, plus an extracted-distribution guard. Packaged-UI evidence was partial: six passed cases and two not applicable. These are scoped checks, not all-features or physical-device certification. Fresh physical-device installation, upgrade and complete real-account sign-in remain unverified in that audit.
+Original installers for 0.2.15, 0.2.17, 0.2.18, 0.2.19, 0.2.20, 0.2.21, 0.2.22, 0.2.23, and 0.2.24 retain their exact original bytes, checksums, and scoped verification notes in [Historical installers](INSTALLER_ARCHIVE.md). None is relabeled as a later release.
 
-Axiom Risk confirmed the required Microsoft runtime redistribution entitlement. Exact bundled notices and the remaining inventory review still apply; publisher confirmation is not an independent legal opinion.
+## Unbuilt work: original 0.2.16 checkpoint
 
-## Unbuilt work — original checkpoint
+**0.2.16 is not an installer.** It is retained as a historical source checkpoint only. Current availability is recorded above and in [Downloads](DOWNLOADS.md).
 
-The following paragraph preserves the original 0.2.16 checkpoint status. Current availability is recorded above and in [Downloads](DOWNLOADS.md); historical model and preview limitations remain attached to their original versions.
+## Legacy Mini branded refresh: 0.2.15-axiom.1
 
-**0.2.16 is not an installer.** It is retained as a source checkpoint. The saved response/context and loading/activity fixes are included in 0.2.17, while native-model quality work remains paused and incomplete. The frozen QA format variation passed nine checks and one synthetic integration; its two live prompts have not run. No experimental replacement model is included in 0.2.17.
-
-## Legacy Mini branded refresh — 0.2.15-axiom.1
-
-**Published separate unsigned prerelease.** Exact local archive member and public-byte verification passed. Branding and offline policies updated; all original Data/model/runtime/setup and launcher bytes preserved. Primary 0.2.29 remains the recommended installer. No new app/model/launcher execution, fresh-device or relocation qualification. [Exact evidence](RELEASE_0_2_15_AXIOM_1_STATUS.md) · [Downloads](DOWNLOADS.md#mini-preconfigured-preview).
+**Published separate unsigned prerelease.** Exact local archive member and public-byte verification passed. Branding and offline policies updated; all original Data/model/runtime/setup and launcher bytes preserved. Primary **0.2.42** remains the recommended installer. No new app/model/launcher execution, fresh-device or relocation qualification. [Exact evidence](RELEASE_0_2_15_AXIOM_1_STATUS.md) · [Downloads](DOWNLOADS.md#mini-preconfigured-preview).
 
 ## Portable editions
 
-The **Mini preconfigured preview ZIP** was published with the installer on 22 September 2026 in [the 0.2.15 release](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/tag/v0.2.15). Exact file/inventory and archive CRC checks passed. GitHub's uploaded byte counts and SHA-256 digests match both pinned files, and their public download URLs return successfully. Its launcher, app/model startup, clean-device behavior and relocation have not been executed or tested. Packaging alone does not establish offline or hardware behavior. No qualified regular/Core portable package is published by this document.
-
-Each actual portable package needs its own exact files, checksums, runtime/model notices, clean bootstrap, data-location explanation and relocation qualification. Do not ship a development virtual environment or a loose executable from another build as a substitute.
+The **Mini preconfigured preview ZIP** was published with the installer in [the 0.2.15 release](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/tag/v0.2.15). Exact file/inventory and archive CRC checks passed, but launcher, app/model startup, clean-device behavior and relocation have not been tested. No qualified Agent 589 portable or Agent 589 Max portable package is published by this document.
 
 A published binary must match its exact release notes, signature disclosure and checksum. A new signed/rebuilt package needs new verification. Website claims and historical note dates are not proof of asset availability.

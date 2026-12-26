@@ -1,6 +1,6 @@
-# Official Mini preview — license addendum
+# Official Mini preview: license addendum
 
-Publisher: **Axiom Risk Group LLC**, based in Minnesota. Contact: [info@axiomriskgroup.com](mailto:info@axiomriskgroup.com). Contact identity updated **5 October 2026**. The original preview grant and artifact identity below are preserved.
+Publisher: **Axiom Risk Group LLC**, based in Minnesota. Contact: [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com). Contact identity updated **5 October 2026**. The original preview grant and artifact identity below are preserved.
 
 This addendum covers only the publisher's official, unmodified `IMPERIUM-0.2.15-Mini-preconfigured-preview-win-x64.zip`, SHA-256 `E6273706210C8669E14517F94DCE2271FF05A91B017F8BC60CD87763E0C71566`.
 

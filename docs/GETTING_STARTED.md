@@ -1,35 +1,35 @@
 # Getting started
 
-## Install and choose a model
+## Install and start your 3-day free trial
 
-Read [Downloads](DOWNLOADS.md) for the exact version, checksum and signing status. A repository archive is not the app. The installer targets Windows x64; suitable Windows/WebView2 support, storage and model hardware are needed. Save work, close the app before upgrades and keep independent backups.
+Read [Downloads](DOWNLOADS.md) for the exact **0.2.42** version, SHA-256 checksum, and signing status. A repository archive is not the app. The installer (~33 MB) targets Windows x64; suitable Windows/WebView2 support, storage, and model hardware are needed.
 
-Open **Settings → Connections → Providers** to connect a model, or **Settings → Agent 589 → Local AI** to download optional Lite, Mini, Regular or Core. Check size and available-memory estimates, choose **Download files**, then **Start**. Nothing downloads or starts automatically. The first Start can download the verified CPU engine; WebView2 may also require internet if missing. Existing models and saved stops remain. Only a ready authenticated model appears in task selectors. See [hardware guidance](HARDWARE_AND_MODELS.md).
+Every new Windows PC starts automatically with a one-time **3-day (72-hour) hardware-locked free trial** inside the app with no credit card required upfront. Subscribe anytime on [imperium589.world/#downloads](https://www.imperium589.world/#downloads) (Individual or Team) and enter your activation email and license key in **Settings → Application → About us & updates** (or at the activation prompt once the trial ends). Manage keys, seats, and invoices anytime via 6-digit email verification on [manage.imperium589.world](https://manage.imperium589.world/).
 
-For an external connection, follow its supported account/API setup. Some routes need the provider's own runtime or account configuration. Login does not guarantee task execution or media entitlement. Keep account codes and keys private, then choose the provider and model in your working environment.
+## Choose a local or cloud model
 
-## Import or create
+- **Local Agent 589 Vulkan models:** Open **Settings → Agent 589 → Local AI** to view live hardware-fit badges for **Agent 589 Mini** (6 GiB), **Agent 589** (10 GiB), **Agent 589 Pro** (16 GiB), and **Agent 589 Max** (24 GiB). Click **Download & Start** on any fitting tier. On first launch, Imperium automatically fetches the verified Vulkan GPU engine (~35 MB for NVIDIA, AMD, and Intel Arc) or falls back to the verified CPU engine. Only one local model runs at a time; pressing **Stop** unloads it completely. See [Hardware and models](HARDWARE_AND_MODELS.md).
+- **Cloud accounts, APIs, and external local servers:** Open **Settings → Connections → Providers** to sign in with Codex or Google Gemini CLI / Antigravity (`Sign in with Google (window)` or `No browser on this PC` code mode), add API keys for Claude, OpenAI, Grok, Perplexity Sonar, or OpenRouter, or connect Ollama, LM Studio, or a custom OpenAI-compatible local endpoint. Keep account codes and keys private.
 
-1. Import a folder/ZIP you are authorized to use, or create a new project.
-2. Review inspection findings and excluded material. Approving sensitive material is an explicit choice; automated coverage has limits.
-3. Let the app prepare the separate Clone and initial saved state. If import fails, follow its recovery message; do not delete Main.
-4. Open Workspace and confirm the project, provider and model.
+## Import or create a project
 
-Describe the intended result and relevant requirements. Attach only material you intend to share. Specific acceptance criteria help, but clear exercises do not require special command syntax. Check the task report when work fails or stops; a model's acknowledgement is not completion.
+1. Import an existing folder/ZIP you are authorized to use, or create a new project.
+2. Review Vault Gate findings and exclusions. Sensitive `.env` files and credentials stay out of the Clone by default while normal source files and assets come through cleanly.
+3. Let Imperium prepare the isolated **Clone** while your **Main** folder stays untouched. If import fails, follow its recovery message; do not delete Main.
+4. Open **Workspace** and confirm the active project, provider, and model.
 
-## Review and apply
+Describe the outcome you want in everyday language. Workspace agents receive full Clone editing and allowlisted terminal tools automatically on current builds.
 
-Inspect changed files in the Clone. Keep or revert work, create a named patch and review its contents, prerequisites and checks. Applying that patch to Main is a separate action.
+## Review, test in Main, and apply
 
-Applied history and rollback are distinct from restoring the current Clone. Inspect the rollback preview, especially when later edits overlap. A rollback may require conflict review and is not a backup system.
+Inspect unified diffs in **Change Review** (works even in folders without Git). When you need to verify an agent's work against live APIs or databases, run human-only **Test in Main** from the Preview panel while Rust scrubs raw, URL-encoded, and base64 `.env` secret values before logs reach the UI.
 
-## Studio, Blueprint and help
+Applying a reviewed patch to Main is always an explicit human step. Applied history and rollback snapshots are separate from Clone states; inspect the conflict preview before rolling back and keep independent backups.
 
-**Studio** works with conversations and supplied attachments. Real generated files appear as attachments; a filename in model text is not a download.
+## Studio, Blueprint, and updates
 
-**Blueprint** develops an outcome, requirements and plan before handing reviewed work to Workspace. It keeps a separate planning history.
+- **Studio** detects every configured provider, local Agent 589 tier, and grouped Open Source Model for chat, PDF/image analysis, and downloadable deliverables without modifying your project Clone.
+- **Blueprint** develops project-scoped requirements and architecture plans before handing off to Workspace.
+- **One-click updates:** Open **Settings → Application → About us & updates**, click **Check now**, and select **Download & update** (or **Download verified installer** to save manually).
 
-Use available help/information controls to replay or skip guides. Click the platform name for its linked overview.
-
-For trouble, check provider readiness, exact errors and retained task reports. Follow hardware guidance rather than forcing simultaneous model startup. [Support](SUPPORT.md) explains what to share safely.
-
+Need help? See [Support](SUPPORT.md) or email [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com).

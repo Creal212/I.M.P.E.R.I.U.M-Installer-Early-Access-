@@ -1,15 +1,15 @@
 # Known limitations
 
-- AI may misunderstand requests, omit steps, invent facts, produce incorrect code, lose context or violate requested formatting. A response is not a correctness pass.
-- CPU Mini suits short text assistance. Complex coding, model self-identification and first-draft planning remain limited in the built evaluation line.
-- 0.2.16 remains a source-only milestone. Native-model quality evaluation, including its QA format variation, is paused and incomplete. The 0.2.17 interface and response-handling changes do not establish model intelligence or correctness.
-- Provider login, API access, task execution and media entitlement differ. Some connections require the provider's own supported setup.
-- Security checks cover inspected material and recorded rules. Unsupported, missing or deferred material can limit coverage.
-- Shadow Verify is experimental; stand-ins do not validate real production services.
+- AI may misunderstand requests, omit steps, invent facts, produce incorrect code, lose context, or violate requested formatting. A response is not a correctness pass.
+- Local model speed and coding quality depend on the selected Agent 589 tier (Mini, Agent 589, Pro, or Max), Vulkan GPU / CPU hardware, and available RAM. Runtime readiness is not a coding-quality certificate.
+- Provider login, API access, task execution, and media entitlement differ by provider. Connecting an account does not guarantee image or video generation.
+- Security checks and Vault Gate exclusions cover inspected material and recorded rules. Unsupported, missing, or deferred files can limit coverage; automated scanning does not guarantee absence of secrets or vulnerabilities.
+- Shadow Verify is experimental; temporary stand-ins do not validate real production services. Human-triggered Test in Main scrubs `.env` secrets from UI logs, but you should still review commands and keep backups.
 - Artifacts need actual verified bytes. Unsupported formats or missing engines may prevent delivery.
-- Apply/rollback can stop on conflicts, changed folder identity, missing evidence or overlapping edits.
-- Optional larger models may be impractical on low-memory hardware; no simultaneous-model guarantee is made.
-- The installer is an early-access release. Fresh-device installation, real-data upgrades and full real-account authentication coverage are incomplete; read its [exact signing and package status](DOWNLOADS.md). Synthetic installer checks are not physical-device qualification.
-- The Mini preconfigured preview is packaging-checked but unlaunched; actual model startup, first-run and relocation are untested. Regular/Core portable editions are planned. An archive is not proof of portable runtime behavior.
+- Apply and rollback can stop on conflicts, changed folder identity, missing evidence, or overlapping edits. Rollback snapshots are not a replacement for independent backups or Git.
+- Only one app-managed local Agent 589 model runs at a time; larger tiers (Pro 16 GiB, Max 24 GiB) require adequate free RAM plus 2 GiB headroom for Windows.
+- The **0.2.42** installer is an unsigned early-access Windows x64 build. Fresh-device installation, real-data upgrade qualification, and exhaustive live testing across every third-party provider account are incomplete; read its [exact signing and package status](DOWNLOADS.md) and [0.2.42 evidence](RELEASE_0_2_42_STATUS.md).
+- Online verification against `www.imperium589.world` is required to start the one-time 3-day free trial, activate or unlink a license key, and re-verify active subscriptions.
+- The legacy 0.2.15 Mini preconfigured preview ZIP is packaging-checked but unlaunched; actual model startup, first-run, and relocation are untested. Agent 589 portable and Agent 589 Max portable editions remain planned without qualified packages.
 
 [Support](SUPPORT.md) · [Release status](RELEASE_STATUS.md)

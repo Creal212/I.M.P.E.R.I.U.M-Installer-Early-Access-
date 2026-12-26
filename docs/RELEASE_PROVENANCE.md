@@ -1,11 +1,20 @@
 # Release-note provenance
 
-This is a curated public history, prepared from the publisher's version-note records and updated on 2026-10-17. Frozen historical records retain their original dates and identities alongside the 0.2.33 release. The records are implementation notes, not proof of public upload, independent certification or archived binary availability. Dates below are copied only from those records. Internal machine paths, QA process identities and private signing material are not published.
+This is a curated public history, prepared from the publisher's version-note records and updated on 2026-12-04. Frozen historical records retain their original dates and identities alongside the **0.2.42** release. The records are implementation notes, not proof of public upload, independent certification, or archived binary availability. Dates below are copied only from those records. Internal machine paths, QA process identities, and private signing material are not published.
 
-The latest installer is **0.2.33**. The 0.2.32 original package, notes and verification remain unchanged. The 0.2.31 original package, notes and verification remain unchanged. The 0.2.30 original package, notes and verification remain unchanged. The 0.2.29 original package, notes and verification remain unchanged. The 0.2.28 original artifact and verification remain unchanged. The historical 0.2.27, 0.2.26, 0.2.25, 0.2.24 and all earlier published packages retain their original identities; 0.2.16 remains a source-only milestone. All four native models remain optional in-app downloads. The 0.2.26 release includes bounded live Codex transport/file evidence, not general model-quality certification. The original .26 source-note hash is retained below; the public note is a curated summary. See [Release status](RELEASE_STATUS.md) and [Downloads](DOWNLOADS.md) for distribution and verification details.
+The latest published installer is **0.2.42**. Previously published packages (0.2.41, 0.2.40, 0.2.36, 0.2.35, 0.2.34, 0.2.33, 0.2.32, 0.2.31, 0.2.30, 0.2.29, 0.2.28, 0.2.27, 0.2.26, 0.2.25, 0.2.24, and earlier) retain their original package bytes, notes, and scoped verification records; 0.2.37 through 0.2.39 remain recorded as prepared checkpoints, and 0.2.16 remains a source-only milestone. All four Agent 589 local models (Mini, Agent 589, Pro, and Max) remain optional in-app downloads with automatic Vulkan GPU acceleration and CPU fallback. See [Release status](RELEASE_STATUS.md) and [Downloads](DOWNLOADS.md) for distribution and verification details.
 
-| Source record | Recorded date | SHA-256 of original note |
+| Source record | Recorded date | SHA-256 of note |
 | --- | --- | --- |
+| [v0.2.42.md](../releases/v0.2.42.md) | 2026-12-04 | `40D37F7EFFB01C4A76E91A6274C54D8541C9CECB8A01BDEC49A185F8C74B7FE1` |
+| [v0.2.41.md](../releases/v0.2.41.md) | 2026-12-04 | `F3F56AD1CCBCC05DE8696C39D4BB814963A56893221A6B772A987020EB6630EE` |
+| [v0.2.40.md](../releases/v0.2.40.md) | 2026-12-04 | `867A78EDD722C721D5DF9DA2FFF4D1AFA111CC39D7FC54E33D6C11F6F4EE4E8A` |
+| [v0.2.39.md](../releases/v0.2.39.md) | 2026-12-03 | `DE07859F905962DCEDA4A35A8BF082DFD01108EBCB126FB6CFB8D7442FE94364` |
+| [v0.2.38.md](../releases/v0.2.38.md) | 2026-12-03 | `7233C4026CCEF40C0A6B488E69B38AEBBABCF26C1F258853DFE8823E2575E64A` |
+| [v0.2.37.md](../releases/v0.2.37.md) | 2026-12-03 | `FA941BDC2714E94021157B8686367E88A2104F5E337A682D03BEAA5687EE2C21` |
+| [v0.2.36.md](../releases/v0.2.36.md) | 2026-11-23 | `EEB8132EC16E2C41609AE5310DE8C3EF78DE4611DC49BF3F15DE45F97C7D8E22` |
+| [v0.2.35.md](../releases/v0.2.35.md) | 2026-11-21 | `AF0318368992C08936DBBFE7B88FECEC13A18D98663DBFC8064C267326F1374F` |
+| [v0.2.34.md](../releases/v0.2.34.md) | 2026-11-21 | `868AA7D514D58F3E0470CF53ABB1EFC729C11412646595F9A4CEF84D17E9B8CD` |
 | [v0.2.33.md](../releases/v0.2.33.md) | 2026-10-17 | `037E92FF27A5661C71B4F772E360388B4A4C6838A594EEEC2E696E056C09D662` |
 | [v0.2.32.md](../releases/v0.2.32.md) | 2026-10-06 | `7E977DF930527EB7C6FF7D9AAA920C82370ACA358AB8C4D78DBADDD1B08718B1` |
 | [v0.2.31.md](../releases/v0.2.31.md) | 2026-10-06 | `B974C86696FD8B10564F7B6E89F756FD6A821AC1491615281F1DF1546D7099FA` |
@@ -40,8 +49,8 @@ The latest installer is **0.2.33**. The 0.2.32 original package, notes and verif
 | [v0.2.27.md](../releases/v0.2.27.md) | 2026-09-28 | `6B259242A5A55AFFB240A9532E1F73FCA8AD0DD8BF9774AA308F1E102ECEB90B` |
 | [v0.2.28.md](../releases/v0.2.28.md) | 2026-09-28 | `F6E38CD1369BAE4C21F98BF1F38C2A9163E44C90DBDA470061A461931F5BA14A` |
 
-The original source-note hashes for 0.2.21 and 0.2.22 were not available in this note-hash audit. Their public notes and exact package identities remain preserved in the archive; no missing note hash is inferred from a binary hash.
+The original source-note hashes for 0.2.21 and 0.2.22 were not available in the earlier note-hash audit. Their public notes and exact package identities remain preserved in the archive; no missing note hash is inferred from a binary hash.
 
-The public pages summarize the relevant changes and data-preservation notes. They intentionally do not copy every implementation detail or make historical setup/model names into current promises. Later release records may supersede earlier workflows.
+The public pages summarize the relevant changes and data-preservation notes. Later release records supersede earlier workflows. Artifact identity and signature disclosures come from each version's separate package audit, not these note hashes. A rebuilt, repackaged, or signed binary needs a new checksum and matching release description.
 
-Artifact identity and signature disclosures come from each version's separate package audit, not these note hashes. The 0.2.15 identities are retained in [Historical installers](INSTALLER_ARCHIVE.md); 0.2.17 has its own [verification record](RELEASE_0_2_17_STATUS.md). A rebuilt, repackaged or signed binary needs a new checksum and matching release description.
+Contact: [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com).

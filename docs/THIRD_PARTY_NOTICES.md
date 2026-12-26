@@ -45,4 +45,4 @@ A model name or benchmark is not permission to redistribute every conversion. Re
 
 QA candidates are not distributed merely because they were researched. The restored baseline and explicit optional previews above are deliberate distribution choices with their limitations retained. Portable editions each need their own exact inventory, required notices and package/lifecycle validation; older preview ZIPs keep their original version. Third-party license rights remain intact regardless of the product's proprietary status.
 
-For notice or rights questions, contact [info@axiomriskgroup.com](mailto:info@axiomriskgroup.com).
+For notice or rights questions, contact [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com).

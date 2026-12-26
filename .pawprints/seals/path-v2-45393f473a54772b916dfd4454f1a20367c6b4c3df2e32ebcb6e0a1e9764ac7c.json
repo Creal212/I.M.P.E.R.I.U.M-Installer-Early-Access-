@@ -1,0 +1,10 @@
+{
+  "version": "pawprints-seal-v2",
+  "contentSha256": "32cd8dc47225fac287da47cd3bc98ce133c6a4aaa0bc9605ddca443028d5d96d",
+  "path": "docs/HARDWARE_AND_MODELS.md",
+  "signer": "MCowBQYDK2VwAyEABYmt8OOw1gzfyd5SyEOLktNY2oXLD6ybIvEUKfVlOFY",
+  "displayMark": "Creal589",
+  "createdAt": "2026-12-26T11:23:22.354Z",
+  "repoScope": "creal212/i.m.p.e.r.i.u.m-installer-early-access-",
+  "signature": "CLwqnnpbFR1qU3ATEbcTVTrIjl1jGP1zzk7FODfjHPDsBvHJQ1Bzqj3dP-SohQJuphf8O26i-1BxPoghGfOqDA"
+}

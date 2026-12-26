@@ -1,27 +1,36 @@
 # Software license
 
-Publisher license revision **5 October 2026**, bundled with the 0.2.29 installer. The license supplied with the particular package you obtained governs that package. This page does not retroactively amend earlier releases. Third-party licenses and mandatory rights remain applicable.
+Publisher license revision **4 December 2026**, current for the **0.2.42** installer. The license supplied with the particular package you obtained governs that package. This page does not retroactively amend earlier releases. Third-party licenses and mandatory rights remain applicable.
 
 ```text
-I.M.P.E.R.I.U.M — END USER LICENSE AGREEMENT (EULA)
+I.M.P.E.R.I.U.M: END USER LICENSE AGREEMENT (EULA)
 
 Publisher: Axiom Risk Group LLC
 Based in Minnesota
-Privacy and support: info@axiomriskgroup.com
+Privacy and support: axiomrisksupport@gmail.com
 Company website: https://www.axiomriskgroup.com/
-Revision: 2026-10-05
+Product website: https://www.imperium589.world/
+Account management: https://manage.imperium589.world/
+Revision: 2026-12-04
 
 IMPORTANT: READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
 
 EARLY ACCESS: This release is unsigned. Use the official versioned download
 and verify its published SHA-256. A checksum identifies bytes; it is not a
-publisher signature. Manual updates replace the application, not your user data.
+publisher signature. In-app Download & update and manual installer upgrades
+replace the application binaries while preserving your user data and saved
+license state.
 
-1. License grant
-   Subject to this EULA, Axiom Risk Group LLC (the publisher) grants you a non-exclusive,
-   non-transferable license to install and use the I.M.P.E.R.I.U.M desktop application
-   ("Software") on devices you own or control, solely in binary form as provided
-   by the official installer.
+1. License grant, 3-day trial, and subscription seats
+   Subject to this EULA, Axiom Risk Group LLC (the publisher) grants you a
+   non-exclusive, non-transferable license to install and use the I.M.P.E.R.I.U.M
+   desktop application ("Software") in binary form on Windows devices you own or
+   control, either during the one-time 3-day (72-hour) hardware-locked free trial
+   or while covered by an active paid Individual, Team, or Enterprise license.
+   Each paid seat activates one active PC at a time, binds to its first
+   activation email, and is subject to the 7-day transfer cooldown after moving
+   to a new PC. Refunded, disputed, or ended subscriptions revoke active access
+   for affected keys.
 
 2. Ownership
    The Software is licensed, not sold. Title, copyright, and all intellectual
@@ -36,23 +45,24 @@ publisher signature. Manual updates replace the application, not your user data.
    (a) redistribute, sublicense, rent, lease, or sell the Software or modified
        copies as a competing or substitute product;
    (b) reverse engineer, decompile, or disassemble the Software to create a
-       competing product, except to the limited extent that applicable law
-       expressly permits despite this restriction;
+       competing product or bypass trial/license enforcement, except to the
+       limited extent that applicable law expressly permits despite this
+       restriction;
    (c) remove or alter publisher notices, trademarks, or digital signatures;
-   (d) publish or host "I.M.P.E.R.I.U.M" installers or updates that you did not obtain
-       from the publisher's official distribution channel.
+   (d) publish or host "I.M.P.E.R.I.U.M" installers or updates that you did not
+       obtain from the publisher's official distribution channel.
 
 4. Updates
-   Updates must come from the publisher's signed update channel or official
-   installer. Do not install unverified third-party "I.M.P.E.R.I.U.M" packages.
-   Evaluation builds explicitly supplied and labeled by the publisher may be
-   unsigned; they are for testing and are not the signed production channel.
+   Updates must come from the publisher's official update channel (including
+   in-app SHA-256-verified Download & update) or official installer downloads.
+   Do not install unverified third-party "I.M.P.E.R.I.U.M" packages. Evaluation
+   builds explicitly supplied and labeled by the publisher may be unsigned.
 
 5. Local data
-   User vault data, settings, projects, and sealed stores under your profile
-   (for example %USERPROFILE%\.aivault or AIVAULT_HOME) remain your data. This
-   installer upgrades application binaries under the install directory and does
-   not delete that user data as part of a normal upgrade.
+   User vault data, settings, projects, downloaded models, and sealed stores
+   under your profile (for example %USERPROFILE%\.aivault or AIVAULT_HOME)
+   remain your data. Normal installer upgrades replace application binaries
+   under the install directory and preserve that user data.
 
 6. No warranty / limitation
    THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND TO THE MAXIMUM
@@ -69,8 +79,8 @@ publisher signature. Manual updates replace the application, not your user data.
    Third-party and open-source components remain governed by their own licenses;
    this EULA does not restrict rights those licenses grant, including any rights
    to use, modify, redistribute, or inspect those components. Bundled notices and
-   license files remain available with the installed resources. Downloaded model
-   weights and optional runtimes may have separate licenses, shown during setup.
+   license files remain available with the installed resources. Optional local
+   Agent 589 model weights and Vulkan/CPU runtimes carry their own licenses.
    Nothing in this EULA limits rights that applicable law does not allow us to
    restrict.
 
@@ -79,10 +89,10 @@ publisher signature. Manual updates replace the application, not your user data.
    authorized to use. Do not use it for unlawful activity, unauthorized access,
    credential theft, malicious software distribution, or infringement of others'
    rights. Imported instructions do not authorize escape from assigned project
-   environments or access to unrelated files.
+   Clone environments or access to unrelated files.
    AI output can be inaccurate, incomplete, insecure, or non-unique. Review
-   important results and licenses before relying on or distributing them. A
-   passed scan or test describes only its inspected scope, not a guarantee of
+   important results, diffs, and licenses before relying on or distributing them.
+   A passed scan or test describes only its inspected scope, not a guarantee of
    correctness, security, legal compliance, or suitability for every purpose.
    Keep independent backups and review changes before applying them to Main.
 
@@ -90,18 +100,17 @@ publisher signature. Manual updates replace the application, not your user data.
    Optional providers, websites, models, engines, and skills have their own
    terms and privacy practices. Requests can transmit permitted task content
    to a selected service and can incur that service's charges. Availability,
-   capabilities, and subscription entitlements are not guaranteed by Axiom Risk Group LLC.
-   Local models require suitable hardware; other running software can reduce
-   available resources. Read Privacy & policies in Settings for data handling
-   and AI guidance. Merely reading those notices does not grant new consent.
+   capabilities, and subscription entitlements are not guaranteed by Axiom Risk
+   Group LLC. Local models require suitable RAM/GPU hardware; other running
+   software can reduce available resources. Read Privacy & policies in Settings
+   for data handling and AI guidance.
 
 11. Contact and mandatory rights
-   Axiom Risk Group LLC is based in Minnesota. For privacy questions and support, contact
-   info@axiomriskgroup.com. Do not include passwords, API keys, or unnecessary
-   sensitive files in your request. Nothing in these terms removes rights that
-   applicable law protects. This document does not select an exclusive court
-   or impose an arbitration term.
+   Axiom Risk Group LLC is based in Minnesota. For privacy questions, billing
+   questions, and support, contact axiomrisksupport@gmail.com. Do not include
+   passwords, API keys, or unnecessary sensitive files in your request. Nothing
+   in these terms removes rights that applicable law protects. This document
+   does not select an exclusive court or impose an arbitration term.
 
 For support and official downloads, use only channels identified by the publisher.
-
 ```

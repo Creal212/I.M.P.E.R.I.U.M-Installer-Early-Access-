@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.42",
+  "latestBuiltVersion": "0.2.43",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.43",
+      "recordDate": "2026-12-26",
+      "title": "Platform-wide security hardening, agent reliability, Vulkan VRAM admission, and updater polish",
+      "status": "published",
+      "buildState": "built",
+      "notes": "releases/v0.2.43.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.43_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.43/I.M.P.E.R.I.U.M_0.2.43_x64-setup.exe",
+          "bytes": 34808682,
+          "sha256": "4e52548d65fcc4dd8fec3a157cde535ce2d45c8bef6d131eafea104e64b0e60a",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_43_STATUS.md",
+            "summary": "Completes a two-pass full-platform security, reliability, and UX sweep across all crates and desktop surfaces: adds host-authorized multi-window capabilities, removes legacy queue_apply bypasses, hardens Clone command and Test in Main isolation while preserving toolchain caches, fixes Windows npm CLI launch for Gemini, Grok, and Claude CLIs, fixes Perplexity and custom API-key routing plus LM Studio VLM support, adds Vulkan VRAM-aware admission with post-stop GPU cache invalidation and cancellable startup, adds Codex 401 OAuth auto-refresh, hardens patch validation and pure-Rust patching, fixes interactive PTY prompt delivery and Windows case-only renames, and hardens the in-app updater with private staging and a 10-second passive exit wait. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.42",
       "recordDate": "2026-12-04",
@@ -971,8 +999,8 @@
       "note": "No clean portable package is qualified or available in this catalog."
     },
     {
-      "id": "agent589-core-portable",
-      "name": "Agent 589 Core portable",
+      "id": "agent589-max-portable",
+      "name": "Agent 589 Max portable",
       "status": "planned",
       "evaluation": "not-run",
       "assets": [],

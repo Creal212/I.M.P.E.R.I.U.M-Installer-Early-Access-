@@ -29,7 +29,7 @@ export function validateCatalog(catalog) {
   function scan(value, path = 'catalog', depth = 0) {
     if (depth > 12) { errors.push(`${path}: excessive nesting`); return; }
     if (typeof value === 'string') {
-      check(!/[\\]|\b[A-Za-z]:[\/\\]|file:\/\/|(?:^|\s)\/[A-Za-z0-9_.-]/i.test(value), path, 'local paths are not public release metadata');
+      check(!/[\u0000-\u001f\u007f<>\\]|\b[A-Za-z]:[\/\\]|file:\/\/|(?:^|\s)\/[A-Za-z0-9_.-]/i.test(value), path, 'control characters, markup, or local paths are not public release metadata');
     } else if (Array.isArray(value)) value.forEach((item, i) => scan(item, `${path}[${i}]`, depth + 1));
     else if (value && typeof value === 'object') for (const [key, item] of Object.entries(value)) scan(item, `${path}.${key}`, depth + 1);
   }
@@ -40,7 +40,7 @@ export function validateCatalog(catalog) {
   check(catalog.repository === REPOSITORY, 'repository', 'repository must match the fixed GitHub allowlist');
   check(typeof catalog.latestBuiltVersion === 'string' && SEMVER.test(catalog.latestBuiltVersion), 'latestBuiltVersion', 'expected strict SemVer');
   text(catalog.recordDateMeaning, 'recordDateMeaning');
-  check(Array.isArray(catalog.releases) && catalog.releases.length > 0 && catalog.releases.length <= 1000, 'releases', 'expected 1–1000 releases');
+  check(Array.isArray(catalog.releases) && catalog.releases.length > 0 && catalog.releases.length <= 1000, 'releases', 'expected 1 to 1000 releases');
   const versions = new Set();
   const releases = Array.isArray(catalog.releases) ? catalog.releases : [];
   for (const [i, release] of releases.entries()) {
@@ -135,6 +135,8 @@ export function selfTest(catalog) {
     ['unknown status', c => { c.releases[0].status = 'ready-tested'; }],
     ['local path in text', c => { c.releases[0].title = 'C:/Users/example/private'; }],
     ['absolute Unix path', c => { c.releases[0].title = 'Recorded in /var/private/build'; }],
+    ['markup in text', c => { c.releases[0].title = '<script>alert(1)</script>'; }],
+    ['control char in text', c => { c.releases[0].title = 'hidden\u0000text'; }],
     ['missing asset claimed tested', c => { c.plannedEditions[0].evaluation = 'passed'; }],
     ['unbuilt release with assets', c => { c.releases.find(r => r.status === 'unreleased').assets = structuredClone(c.releases.find(r => r.assets.length).assets); }],
     ['published without assets', c => { const r = c.releases.find(r => r.assets.length); r.status = 'published'; r.assets = []; }],

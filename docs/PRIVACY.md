@@ -1,66 +1,46 @@
 # Privacy notice
 
-Revision: **5 October 2026**
+Revision: **4 December 2026**
 
 Publisher: **Axiom Risk Group LLC**, based in **Minnesota**
-Contact: [info@axiomriskgroup.com](mailto:info@axiomriskgroup.com)
+Contact: [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com)
 
 ## Scope and versions
 
-This notice covers the desktop platform, its distribution repository and [product website](https://www.imperium589.world/), hosted on Vercel. Features and controls vary by release. Current releases include offline policies in Settings and the 0.2.29 installer also includes standalone readable documents in resources/legal; this does not add that screen to the older 0.2.15 package, change a provider's practices or enable a setting on your behalf.
+This notice covers the I.M.P.E.R.I.U.M desktop application (current release **0.2.42**), this public distribution repository, the [product website](https://www.imperium589.world/), and the buyer-only [Account & Key Management portal](https://manage.imperium589.world/). Features and controls vary by release; current releases include offline policy notices in Settings and under `resources/legal`.
 
-The local project workflow does not require a publisher-hosted cloud account. A local model runs on your computer. A cloud/API connection sends requests to the selected service; review the actual endpoint in Providers rather than trusting a display name.
+The local project workflow does not require uploading your codebase to Axiom Risk Group LLC. Local Agent 589 models run on your computer. Cloud or API connections send requests to the provider you choose; review the actual endpoint in Providers rather than trusting a display name.
 
 ## Local information
 
-Depending on what you use, retained data includes prompts, attachments, answers, conversations, plans and summaries; project paths, Clones, generated files, saved states, patch/rollback history and findings; provider configuration/authentication state; preferences, models, runtimes, skills and local activity/errors.
+Depending on what you use, retained data on your PC includes prompts, attachments, answers, conversations, plans, and summaries; project paths, Clones, generated files, saved states, patch/rollback history, and scan findings; DPAPI-protected provider configuration/authentication state; license activation metadata; preferences, downloaded models, runtimes, skills, and local diagnostics.
 
-These records support continuing work, integrations, review and recovery. Paths and logs can identify people or projects even when credentials are redacted. Not every conversation, export, log or project file is encrypted. Protect your device account, backups and synchronized folders.
+Paths and logs can identify people or projects even when credentials are redacted. Not every conversation, export, log, or project file is encrypted. Protect your Windows account, backups, and synchronized folders.
+
+## Trials, licensing, subscriptions, and email delivery
+
+- **3-day free trial and license activation:** On a new Windows PC without a saved license key, the desktop app verifies a one-time 3-day (72-hour) hardware-locked free trial against `www.imperium589.world` using one-way SHA-256 hashes of the Windows machine identifier and local drive/BIOS hardware identifiers (never raw serial numbers or project files). When you activate or unlink a license key, the app sends the activation email, license key, and one-way PC identifier to our license service on `www.imperium589.world`.
+- **Stripe billing & Checkout:** Active Individual ($29/mo or $290/yr) and Team (5+ seats from $115/mo or $1,150/yr) subscriptions are processed by **Stripe** (Checkout and Customer Billing Portal). Payment card details are handled directly by Stripe under the [Stripe Privacy Policy](https://stripe.com/privacy).
+- **Private Vercel Blob storage:** Our license service stores Stripe subscription and customer references, buyer email, optional Team recipient emails, SHA-256 hashed license keys (never plaintext keys), first-activation emails, one-way PC and hardware hashes, unlink cooldown timestamps, and short-lived 6-digit verification code hashes in private **Vercel Blob** storage.
+- **Transactional email via Resend:** License key emails, Team buyer summaries, and 6-digit management verification codes are sent through **Resend** under the [Resend Privacy Policy](https://resend.com/legal/privacy-policy).
+- **Management portal session cookie:** Signing in at `manage.imperium589.world` sets a single short-lived `HttpOnly`, `SameSite=Strict`, `Secure` session cookie (`imp_mgr_sess`, 45-minute maximum lifetime, scoped to `/api/licenses/manage`). No advertising tracker or third-party analytics script is included.
 
 ## Network recipients
 
-A selected cloud provider can receive your prompt, permitted history, selected attachments, relevant clone excerpts and tool results. Authentication can disclose account/device details. Its retention, training and location terms apply; clearing local history does not erase its copies.
+A selected cloud provider (such as Codex, Google Gemini CLI / Antigravity, Claude, OpenAI, Grok, Perplexity Sonar, or OpenRouter) receives your prompt, permitted history, selected attachments, relevant Clone excerpts, and tool results under that provider's terms. Clearing local history does not erase remote copies.
 
-In the 0.2.26 changes, supported image tools send a nonsensitive visual prompt through the selected Codex subscription or supported OpenAI, Google Gemini or xAI API connection. The xAI video tool sends a prompt to that selected API account and polls its job status. Provider usage charges or subscription allowances can apply. The app does not silently borrow another account or replace a subscription request with paid API billing. Stop ends local waiting/delivery; an accepted remote generation can continue and incur charges. Interrupted jobs are not automatically resubmitted.
+Supported image tools send a non-sensitive visual prompt through your selected account, and xAI video generation polls the selected account's remote job; provider charges or subscription allowances apply. Stop prevents local delivery but may not cancel an accepted remote job. Studio uses its selected connection and enabled tools rather than an unrelated project's offline setting; choose an offline model and disable network tools for local-only Studio work.
 
-Generated images and videos can be stored with task receipts, Clones or Studio/Blueprint output records. Checks and quarantine reduce specific risks; image decoding and static MP4 inspection do not establish safe visual content, absence of malware or correct functionality. Do not include secrets or personal information unnecessarily in generation prompts.
+Enabled web tools contact target websites or search services. Optional Agent 589 model, Vulkan/CPU engine, WebView2, and in-app update downloads contact their respective hosts (including GitHub Releases for app updates), which receive ordinary connection metadata such as IP address and requested file.
 
-Studio Chat does not inherit an unrelated project's offline setting: its separate session supports the selected connection and enabled tools. Blueprint uses its selected project's policy. Choose an offline model and disable network tools for local-only Studio work; a project's offline setting does not disable Studio networking. Disabled tool permissions still apply. This distinction does not authorize cloud requests without the selected task and connection.
+The website and management portal run on **Vercel** ([Vercel Privacy Notice](https://vercel.com/legal/privacy-notice)). Browser preferences (theme, decorative motion, and guide state) stay in browser storage, and the website guide matches questions locally without sending them to an AI model or server. To display current release availability on Downloads and the Release journal, the website calls its own `/api/catalog` and `/api/installer` endpoints, which proxy public GitHub release metadata server-side. Direct links to **GitHub** ([GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)) or the optional **Discord** community ([Discord Privacy Policy](https://discord.com/privacy)) connect your browser directly to those services when clicked; no Discord widget or tracking script is embedded.
 
-Enabled web tools contact websites/services for the task. Model, runtime, skill and update downloads contact their hosts, which can receive ordinary connection information such as IP address and requested resource. Offline task use needs components already installed; it does not turn off Windows networking, other apps or separately initiated sign-in/download actions.
+## Support, retention, and deletion
 
-The product website uses **Vercel** hosting. Hosting and delivery can involve request/connection data such as IP address, browser information, requested URL and technical logs for serving, securing and diagnosing the site. This notice does not state that hosting creates zero logs, or that Vercel's policy replaces Axiom Risk Group LLC's responsibilities. See [Vercel's privacy notice](https://vercel.com/legal/privacy-notice).
+Emailing [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com) shares your message and attachments with our support mailbox. Do not send passwords, API keys, device codes, or confidential project files. Report security vulnerabilities privately via [SECURITY.md](SECURITY.md).
 
-The website stores theme and guide preferences in your browser. Its guide matches questions against a local reference library, without sending questions to a model or server. Hardware selections stay on the page. The Downloads and Release journal pages retrieve this repository's public release catalog from `raw.githubusercontent.com`, omitting cookies and referrer information. GitHub receives ordinary connection information; those requests do not include guide questions, device selections or project data. A bundled catalog is available if the live request fails. No analytics or advertising script is included.
-
-Repository visits, downloads and issues use **GitHub**, whose account, content and connection-data handling is described in its [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Public issues and attachments are visible to others.
-
-The optional [Imperium community on Discord](https://discord.gg/WZCxhjPwE) is reached through an ordinary outbound link. No Discord widget, embedded chat, automatic message sending or Discord integration is included in this website or these documentation pages. Opening the link contacts Discord; joining or posting shares information with Discord and, according to channel permissions, other members or moderators. Discord's account, connection-data and content handling is described in its [Privacy Policy](https://discord.com/privacy). Community feedback may be used to understand issues and improve the product. Do not post passwords, API keys, device codes, private project files or unredacted logs; report vulnerabilities through [private security reporting](SECURITY.md).
-
-The website/repository documentation does not establish a checkout, publisher-hosted user account or marketing subscription. A future form, analytics service or payment integration needs a corresponding disclosure and any required choice before use.
-
-## Support, learning and diagnostics
-
-Email support receives the information you choose to send through email services and uses it to handle your request. Do not send passwords, API keys, device codes or unnecessary sensitive documents. No fixed retention period for support correspondence is promised here.
-
-Conversation summaries can omit details. Where optional local learning capture is available and enabled, it can retain task/tool transcripts and routing outcomes locally. Turning it off stops new capture without deleting earlier records. The source-described capture feature does not automatically upload these records or retrain a cloud model. Review the controls and defaults in your actual release.
-
-Local receipts and diagnostics may exist even with app telemetry disabled. Provider, operating-system, website and dependency diagnostics are separate. Merely opening a policy page is not consent to new collection.
-
-## Retention and deletion
-
-App data normally uses your profile's `.aivault` folder or an explicitly configured location. Main projects, exports and work may live elsewhere. Local records remain until the relevant control removes them, a history limit replaces them or you deliberately delete retained data. There is no single deletion schedule for all records.
-
-Quarantine retains files for inspection/recovery. Clearing a conversation does not necessarily erase attachments, reports, backups, learning records or provider copies. Removing a project registration does not request deletion of Main. Deleting history does not undo applied patches.
-
-Normal upgrades preserve user data; uninstalling is not complete erasure. Review confirmations, back up needed work and close the app before manually managing retained data. Hosting/support retention depends on operational need, applicable obligations and the relevant service; this notice does not invent a fixed period.
+Local app data normally lives in your profile's `.aivault` folder or configured data location. Normal upgrades and one-click **Download & update** preserve user data and saved license state; uninstalling does not automatically erase all user projects or `.aivault` records. Subscription and billing records may be retained as needed to operate active licenses, prevent abuse, resolve disputes, or meet legal obligations.
 
 ## Choices and rights
 
-Choose providers carefully, limit attachments, review exclusions and available skill/learning controls, and use supported offline workflows where appropriate. Filtering can miss sensitive material.
-
-Rights depend on location, applicable law and processing. Contact the address above for access, correction, deletion or other privacy requests, identifying the relevant interaction without unnecessary secrets. A provider may also need to handle requests about its own copy. Where an appeal applies, email **Privacy appeal** with the original request/decision and reason for review. You may complain to the relevant privacy authority.
-
-Axiom Risk Group LLC's Minnesota location alone is not a claim that every statutory provision applies to every interaction. Minnesota's statutory rights and appeal provisions are available from the [Minnesota Legislature](https://www.revisor.mn.gov/statutes/cite/325M.13).
-
-Changes to data use require an appropriate explanation and any legally required choice. Updating this text alone does not authorize a new use. Privacy promises must reflect actual practices, consistent with [FTC guidance](https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/01/ai-companies-uphold-your-privacy-confidentiality-commitments). No blanket worldwide compliance guarantee is made.
+Choose providers carefully, limit attachments, review Vault Gate exclusions and Skills permissions, and use offline local models where appropriate. Rights depend on location and applicable law (including Minnesota statutory rights where applicable, see [Minnesota Statutes 325M.13](https://www.revisor.mn.gov/statutes/cite/325M.13)). Contact [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com) for access, correction, deletion, or privacy appeals, without sending unnecessary sensitive documents. Privacy disclosures reflect actual practices consistent with [FTC guidance](https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/01/ai-companies-uphold-your-privacy-confidentiality-commitments).
