@@ -1,6 +1,6 @@
-# Latest installer and verification: 0.2.43
+# Latest installer and verification: 0.2.44
 
-The current installer is **0.2.43**. Download it free from [imperium589.world](https://www.imperium589.world/#downloads) or the official GitHub Release (`v0.2.43`). [Changes](../releases/v0.2.43.md). Every new Windows PC includes a one-time **3-day (72-hour) hardware-locked free trial** inside the app with no credit card required upfront; subscribe anytime on Individual ($29/mo or $290/yr) or Team (5+ seats from $115/mo or $1,150/yr) and manage keys on [manage.imperium589.world](https://manage.imperium589.world/). Earlier installers remain recorded in [Historical installers](INSTALLER_ARCHIVE.md) and are not the current download. Compare a received file with the complete SHA-256 checksum below.
+The current installer is **0.2.44**. Download it free from [imperium589.world](https://www.imperium589.world/#downloads) or the official GitHub Release (`v0.2.44`). [Changes](../releases/v0.2.44.md). Every new Windows PC includes a one-time **3-day (72-hour) hardware-locked free trial** inside the app with no credit card required upfront; subscribe anytime on Individual ($29/mo or $290/yr) or Team (5+ seats from $115/mo or $1,150/yr) and manage keys on [manage.imperium589.world](https://manage.imperium589.world/). Earlier installers remain recorded in [Historical installers](INSTALLER_ARCHIVE.md) and are not the current download. Compare a received file with the complete SHA-256 checksum below.
 
 Only attached official release assets are app packages. This release is unsigned early-access Windows x64 software. Repository/source archives are not the application.
 
@@ -12,19 +12,19 @@ On Imperium **0.2.41 and newer**, open **Settings → Application → About us &
 
 **Download verified installer** remains available alongside **Download & update** if you prefer to save a copy to a folder of your choice and run setup yourself.
 
-Older clients through 0.2.40 can update by downloading and running the 0.2.43 Windows installer directly over the existing installation. Clients through 0.2.30 require one manual installation of 0.2.31 or later to receive the working release checker. A checksum match identifies file bytes; it is not publisher signing.
+Older clients through 0.2.40 can update by downloading and running the 0.2.44 Windows installer directly over the existing installation. Clients through 0.2.30 require one manual installation of 0.2.31 or later to receive the working release checker. A checksum match identifies file bytes; it is not publisher signing.
 
 ## Exact installer identity
 
 | Field | Verified value |
 | --- | --- |
-| Filename | `I.M.P.E.R.I.U.M_0.2.43_x64-setup.exe` |
-| Size | 34,808,682 bytes |
-| SHA-256 | `4e52548d65fcc4dd8fec3a157cde535ce2d45c8bef6d131eafea104e64b0e60a` |
-| App version | 0.2.43 |
+| Filename | `I.M.P.E.R.I.U.M_0.2.44_x64-setup.exe` |
+| Size | 35,084,359 bytes |
+| SHA-256 | `aabcc4605654bc10c36ecf0d48d9ba7d5d7d78cfa34fe9d1e62525c62acc9525` |
+| App version | 0.2.44 |
 | Installer / app Authenticode | NotSigned / NotSigned |
 
-The local 44-stage release regression passed before this package was bundled. Fresh-device installation and real-data upgrade were not run. [Read the scoped evidence](RELEASE_0_2_43_STATUS.md). No new portable version is implied.
+The local 44-stage release regression passed before this package was bundled. Fresh-device installation and real-data upgrade were not run. [Read the scoped evidence](RELEASE_0_2_44_STATUS.md). No new portable version is implied.
 
 Use PowerShell `Get-FileHash -Algorithm SHA256 -LiteralPath "path-to-downloaded-installer.exe"` and compare the complete hash. Save work, keep independent backups, and keep Windows security protections enabled.
 
@@ -39,7 +39,7 @@ Use PowerShell `Get-FileHash -Algorithm SHA256 -LiteralPath "path-to-downloaded-
 - Preserved: all 40 original Data files, model/runtime/setup values, 13 original App resources and VBS launcher.
 - **Not tested:** launcher execution, actual app/model startup, clean-device behavior or moving the package.
 
-This separate unsigned manual prerelease is an **Axiom-branded refresh of the legacy 0.2.15 Mini preview**. It preserves that preview's bundled model, runtime and setup behavior; it is not the current 0.2.43 installer or its four-tier Vulkan model catalog. It includes a newly built executable, updated publisher/brand/policy documents and the original README/manifest archived unchanged. No populated user profile or development environment is copied.
+This separate unsigned manual prerelease is an **Axiom-branded refresh of the legacy 0.2.15 Mini preview**. It preserves that preview's bundled model, runtime and setup behavior; it is not the current 0.2.44 installer or its four-tier Vulkan model catalog. It includes a newly built executable, updated publisher/brand/policy documents and the original README/manifest archived unchanged. No populated user profile or development environment is copied.
 
 The [original 0.2.15 ZIP](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.15/IMPERIUM-0.2.15-Mini-preconfigured-preview-win-x64.zip) is unchanged: 1,300,627,851 bytes, SHA-256 `E6273706210C8669E14517F94DCE2271FF05A91B017F8BC60CD87763E0C71566`. Its historical qualifications remain intact.
 

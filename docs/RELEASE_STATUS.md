@@ -1,8 +1,12 @@
 # Release status
 
-## Latest installer: 0.2.43
+## Latest installer: 0.2.44
 
-**Published unsigned early access.** Completes a two-pass full-platform security, reliability, and UX sweep across all crates and desktop surfaces: adds host-authorized secondary window creation with split capabilities, removes legacy `queue_apply` bypasses and client-supplied orchestration capability overrides, hardens Clone command and Test in Main isolation while preserving toolchain caches, fixes Windows npm CLI launch for Gemini, Grok, and Claude CLIs, fixes Perplexity and custom API-key auth plus LM Studio VLM discovery, adds Vulkan VRAM-aware admission with post-stop GPU cache invalidation and cancellable startup, adds Codex 401 OAuth auto-refresh, hardens patch validation and pure-Rust patching, fixes interactive PTY prompt delivery and Windows case-only renames, and hardens one-click Download & update with private staging and a 10-second passive exit wait. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_43_STATUS.md) · [Download](DOWNLOADS.md).
+**Published unsigned early access.** Completes a market-readiness sweep across the desktop app, Rust workspace, NSIS installer, and licensing/website stack: upgrades Rust and SQLite dependencies to resolve upstream CVEs, restores full tier-gated Clone coding tools to Agent 589 local models with DPAPI-sealed verified package stamps, fixes native context compaction and `vulkan-pending` GPU VRAM admission, adds core IDE keyboard shortcuts (`Ctrl+P`, `Ctrl+Shift+F`, `Ctrl+B`, `Ctrl+\``, `Ctrl+Tab`), color-highlighted unified diffs, batch Keep all / Revert all controls, unsaved-changes protection, book-cream high-contrast fixes, fresh-install FirstProviderGuide navigation fix, CDN-cached update discovery via `www.imperium589.world/api/catalog` with GitHub fallback and startup staging cleanup, NSIS upgrade defaults (`Do not uninstall`, `allowDowngrades: false`, `QuietUninstallString`, synchronized commercial EULA and legal policies), hardware trial stability without `BIOSVersion`, and clean production `dist/` bundles. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_44_STATUS.md) · [Download](DOWNLOADS.md).
+
+## Historical installer: 0.2.43
+
+**Published unsigned early access.** Completes a two-pass full-platform security, reliability, and UX sweep across all crates and desktop surfaces: adds host-authorized secondary window creation with split capabilities, removes legacy `queue_apply` bypasses and client-supplied orchestration capability overrides, hardens Clone command and Test in Main isolation while preserving toolchain caches, fixes Windows npm CLI launch for Gemini, Grok, and Claude CLIs, fixes Perplexity and custom API-key auth plus LM Studio VLM discovery, adds Vulkan VRAM-aware admission with post-stop GPU cache invalidation and cancellable startup, adds Codex 401 OAuth auto-refresh, hardens patch validation and pure-Rust patching, fixes interactive PTY prompt delivery and Windows case-only renames, and hardens one-click Download & update with private staging and a 10-second passive exit wait. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_43_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
 ## Historical installer: 0.2.42
 
@@ -78,7 +82,7 @@ Original installers for 0.2.15, 0.2.17, 0.2.18, 0.2.19, 0.2.20, 0.2.21, 0.2.22, 
 
 ## Legacy Mini branded refresh: 0.2.15-axiom.1
 
-**Published separate unsigned prerelease.** Exact local archive member and public-byte verification passed. Branding and offline policies updated; all original Data/model/runtime/setup and launcher bytes preserved. Primary **0.2.42** remains the recommended installer. No new app/model/launcher execution, fresh-device or relocation qualification. [Exact evidence](RELEASE_0_2_15_AXIOM_1_STATUS.md) · [Downloads](DOWNLOADS.md#mini-preconfigured-preview).
+**Published separate unsigned prerelease.** Exact local archive member and public-byte verification passed. Branding and offline policies updated; all original Data/model/runtime/setup and launcher bytes preserved. Primary **0.2.44** remains the recommended installer. No new app/model/launcher execution, fresh-device or relocation qualification. [Exact evidence](RELEASE_0_2_15_AXIOM_1_STATUS.md) · [Downloads](DOWNLOADS.md#mini-preconfigured-preview).
 
 ## Portable editions
 

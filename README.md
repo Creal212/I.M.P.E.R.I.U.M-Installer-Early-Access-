@@ -4,29 +4,29 @@
 
 <p align="center">Your ideas. Your models. Your final say.</p>
 
-<p align="center"><a href="https://www.imperium589.world/">Explore the website</a> · <a href="https://manage.imperium589.world/">Manage keys &amp; subscriptions</a> · <a href="https://discord.gg/WZCxhjPwE">Join the Discord community</a></p>
+<p align="center"><a href="https://www.imperium589.world/">Explore the website</a> · <a href="https://manage.imperium589.world/">Manage keys &amp; subscriptions</a> · <a href="https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/issues">Issues &amp; feedback</a></p>
 
 **Plan your work. Build in an isolated Clone. Review every diff before patching Main.**
 
-## Latest installer: 0.2.43
+## Latest installer: 0.2.44
 
-[What changed](releases/v0.2.43.md) · [Setup and checksum](docs/DOWNLOADS.md) · [Release v0.2.43](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/tag/v0.2.43)
+[What changed](releases/v0.2.44.md) · [Setup and checksum](docs/DOWNLOADS.md) · [Release v0.2.44](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/tag/v0.2.44)
 
-**New here?** Download the compact (~33 MB) Windows x64 installer free from [imperium589.world](https://www.imperium589.world/#downloads) or the official GitHub Release (`v0.2.43`). Every new PC starts with a one-time **3-day (72-hour) hardware-locked free trial** inside the app with no credit card required upfront. Subscribe anytime on Individual ($29/mo or $290/yr) or Team (5 to 25 seats from $115/mo or $1,150/yr) and manage keys, seats, and invoices via email verification on [manage.imperium589.world](https://manage.imperium589.world/). Earlier installers remain recorded in the [Historical installers archive](docs/INSTALLER_ARCHIVE.md) and the [complete changelog](CHANGELOG.md).
+**New here?** Download the compact (~33 MB) Windows x64 installer free from [imperium589.world](https://www.imperium589.world/#downloads) or the official GitHub Release (`v0.2.44`). Every new PC starts with a one-time **3-day (72-hour) hardware-locked free trial** inside the app with no credit card required upfront. Subscribe anytime on Individual ($29/mo or $290/yr) or Team (5 to 25 seats from $115/mo or $1,150/yr) and manage keys, seats, and invoices via email verification on [manage.imperium589.world](https://manage.imperium589.world/). Earlier installers remain recorded in the [Historical installers archive](docs/INSTALLER_ARCHIVE.md) and the [complete changelog](CHANGELOG.md).
 
-[**Join the Imperium community on Discord**](https://discord.gg/WZCxhjPwE) to share ideas, report ordinary bugs, and get feedback on what you are building.
+[**Report bugs or share feedback on GitHub Issues**](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/issues) or email [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com) for product support.
 
-**Early access:** 0.2.43 is unsigned and ships as an early-access Windows x64 build. Its [versioned release](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/tag/v0.2.43) carries the exact installer and SHA-256 checksum. Read the [scoped verification and limitations](docs/RELEASE_0_2_43_STATUS.md). The separate legacy Mini branded refresh is version 0.2.15-axiom.1; the original 0.2.15 preview remains unchanged. GitHub's repository/source archives are not the application.
+**Early access:** 0.2.44 is unsigned and ships as an early-access Windows x64 build. Its [versioned release](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/tag/v0.2.44) carries the exact installer and SHA-256 checksum. Read the [scoped verification and limitations](docs/RELEASE_0_2_44_STATUS.md). The separate legacy Mini branded refresh is version 0.2.15-axiom.1; the original 0.2.15 preview remains unchanged. GitHub's repository/source archives are not the application.
 
-### Platform-wide security hardening, agent reliability, and Vulkan VRAM admission (0.2.43)
+### Market-readiness release: CVE upgrades, Agent 589 Clone tools, IDE diffs and shortcuts, NSIS upgrade polish (0.2.44)
 
-- **Hardened multi-window, Clone, and patch boundaries:** Adds host-authorized secondary window creation (`File -> New Window`), removes legacy `queue_apply` bypasses and client-supplied orchestration capability overrides, hardens Clone command and Test in Main isolation while preserving host toolchain caches, and enforces `copy from`/`copy to` and symlink/gitlink checks in patch validation.
-- **Reliable provider, CLI, and local AI execution:** Fixes Windows verbatim path dispatch for npm subscription CLIs (`gemini.cmd`, `grok.cmd`, `claude.cmd`), fixes Perplexity and custom API-key credential routing plus LM Studio VLM model discovery, adds Vulkan VRAM-aware admission with post-stop GPU cache invalidation and cancellable startup, and adds Codex OAuth 401 auto-refresh.
-- **Interactive terminal, updater, and UI fixes:** Fixes interactive PTY prompt delivery during secret redaction, Windows case-only `move_file` renames, `VersionUpdates` live scan sync, light-theme model picker and code contrast, and hardens one-click Download & update with private staging, exclusive read-only verification locks, and a 10-second passive exit wait.
+- **Core IDE polish and visual clarity:** Adds `Ctrl+P` Quick Open, `Ctrl+Shift+F` Search, `Ctrl+B` Explorer, `Ctrl+\`` Terminal, and `Ctrl+Tab` tab cycling, color-highlighted unified diffs with batch **Keep all** / **Revert all**, unsaved-changes protection on project switch and window close, high-contrast `book-cream` fixes, and fresh-install `FirstProviderGuide` navigation fixes.
+- **Full Agent 589 local coding tools and Vulkan startup speed:** Restores tier-gated Clone coding tools (`candidate.edit_file`, `delete_file`, `move_file`, `run_command`, `context.search_files`, `get_git_state`, `get_diagnostics`) to Agent 589 local models, preserves the latest tool output across context compaction, fixes `vulkan-pending` GPU admission, and caches DPAPI-sealed verified package stamps to skip redundant multi-GB re-hashing on ordinary launches.
+- **Security, packaging, and update resilience:** Upgrades shipped Rust/SQLite dependencies (`rusqlite 0.44` / `libsqlite3-sys 0.41`, `rustls-webpki 0.103.17`, `webpki-roots 1.0.12`, `serde_json 1.0.157`, `url 2.5.9`, `tokio 1.55`, `rustix 1.1.7`, `cookie 0.18.4`), adds CDN-cached update discovery via `www.imperium589.world/api/catalog` with GitHub fallback and startup staging cleanup, sets NSIS upgrade defaults (`Do not uninstall`, `allowDowngrades: false`, `QuietUninstallString`, publisher PE metadata, synced commercial EULA), and stabilizes hardware trial IDs across routine BIOS updates.
 
 ### One-click Download & update (0.2.41+)
 
-Open **Settings → Application → About us & updates → Version & updates**, click **Check now**, and choose **Download & update** (alongside **Download verified installer** for manual saving). Imperium saves the SHA-256-verified installer directly to your Windows `Downloads` folder without clobbering existing files, stops owned background runtimes, launches the passive updating installer with a 3-second graceful exit wait, closes cleanly, and reopens updated while preserving your activation email, license key, projects, and downloaded models.
+Open **Settings → Application → About us & updates → Version & updates**, click **Check now**, and choose **Download & update** (alongside **Download verified installer** for manual saving). On 0.2.43+, Imperium stages the SHA-256-verified installer privately under `%LOCALAPPDATA%\IMPERIUM\updates\` with an exclusive read-only handle lock across verification and launch, stops owned background runtimes and terminals, launches the passive updating installer with a 10-second graceful exit wait, closes cleanly, and reopens updated while preserving your activation email, license key, projects, and downloaded models.
 
 ### Four-tier Agent 589 local Vulkan lineup
 
@@ -48,7 +48,7 @@ Use local Agent 589 Vulkan models or connect Codex, Google Gemini CLI (`gemini` 
 
 ## From idea to reviewed change
 
-1. **Install and start your 3-day trial.** Download 0.2.43, open Imperium, and link a license key anytime in Settings.
+1. **Install and start your 3-day trial.** Download 0.2.44, open Imperium, and link a license key anytime in Settings.
 2. **Import or create a project.** Vault Gate detects `.env` files and credentials so secrets stay out of the Clone.
 3. **Choose a local or cloud model.** Start an optional Agent 589 Vulkan tier or connect your cloud subscription or API key.
 4. **Build in the Clone and inspect diffs.** Plan in Blueprint or build in Workspace, review unified patches, and optionally run Test in Main.
@@ -58,8 +58,8 @@ Use local Agent 589 Vulkan models or connect Codex, Google Gemini CLI (`gemini` 
 
 | Package | Status |
 | --- | --- |
-| **0.2.42 Windows x64 installer** | Published unsigned early-access build. Includes 3-day hardware-locked free trial, one-click Download & update, and 4-tier Agent 589 Vulkan lineup. [Notes](releases/v0.2.42.md) |
-| **Historical 0.2.41, 0.2.40, and earlier installers** | Recorded in [Historical installers](docs/INSTALLER_ARCHIVE.md) with original checksums and verification records. |
+| **0.2.44 Windows x64 installer** | Published unsigned early-access build. Includes 3-day hardware-locked free trial, CDN-cached update discovery and hardened Download & update, Agent 589 Vulkan Clone coding tools, IDE unified diffs and shortcuts, and CVE dependency upgrades. [Notes](releases/v0.2.44.md) |
+| **Historical 0.2.43, 0.2.42, 0.2.41, 0.2.40, and earlier installers** | Recorded in [Historical installers](docs/INSTALLER_ARCHIVE.md) with original checksums and verification records. |
 | **Legacy Mini 0.2.15-axiom.1 branded refresh** | [Separate unsigned manual preview](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.15-axiom.1/IMPERIUM-0.2.15-axiom.1-Mini-preconfigured-preview-win-x64.zip). Retains the legacy model/runtime/setup bytes; app/model startup, clean-device behavior, and relocation remain untested. [Evidence](docs/RELEASE_0_2_15_AXIOM_1_STATUS.md) |
 | **Historical 0.2.15 Mini preconfigured preview ZIP** | [Original 0.2.15 preview](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.15/IMPERIUM-0.2.15-Mini-preconfigured-preview-win-x64.zip). Older app build; launcher, first-run, model startup, and relocation remain **untested**. [Requirements](docs/DOWNLOADS.md#mini-preconfigured-preview) |
 | **Agent 589 portable** | Planned; no qualified package or download. |
@@ -73,10 +73,10 @@ A scan pass describes its inspected scope, not a guarantee of safety. AI can pro
 
 Published by **Axiom Risk Group LLC**, based in Minnesota. Contact [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com).
 
-## Community
+## Support & feedback
 
-[Join us on Discord](https://discord.gg/WZCxhjPwE) to discuss projects, suggest improvements, and share bug reports. Include your app version, what you expected, and a small, redacted example when asking for help.
+Open an issue on [GitHub Issues](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/issues) or email [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com) to suggest improvements and share bug reports. Include your app version, what you expected, and a small, redacted example when asking for help.
 
-Keep passwords, API keys, device codes, private project files, and unredacted logs out of community channels. Report security vulnerabilities through our [private security reporting route](docs/SECURITY.md), rather than posting exploitable details publicly. Email remains available through [Support](docs/SUPPORT.md); joining Discord is optional.
+Keep passwords, API keys, device codes, private project files, and unredacted logs out of public issues. Report security vulnerabilities through our [private security reporting route](docs/SECURITY.md), rather than posting exploitable details publicly. See [Support](docs/SUPPORT.md) for details.
 
 [Version history](CHANGELOG.md) · [Privacy](docs/PRIVACY.md) · [Use guidance](docs/TERMS_OF_USE.md) · [Software license](docs/EULA.md) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md) · [Security reports](docs/SECURITY.md) · [Release provenance](docs/RELEASE_PROVENANCE.md)

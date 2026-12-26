@@ -1,13 +1,13 @@
 # Privacy notice
 
-Revision: **4 December 2026**
+Revision: **26 December 2026**
 
 Publisher: **Axiom Risk Group LLC**, based in **Minnesota**
 Contact: [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com)
 
 ## Scope and versions
 
-This notice covers the I.M.P.E.R.I.U.M desktop application (current release **0.2.42**), this public distribution repository, the [product website](https://www.imperium589.world/), and the buyer-only [Account & Key Management portal](https://manage.imperium589.world/). Features and controls vary by release; current releases include offline policy notices in Settings and under `resources/legal`.
+This notice covers the I.M.P.E.R.I.U.M desktop application (current release **0.2.44**), this public distribution repository, the [product website](https://www.imperium589.world/), and the buyer-only [Account & Key Management portal](https://manage.imperium589.world/). Features and controls vary by release; current releases include offline policy notices in Settings and under `resources/legal`.
 
 The local project workflow does not require uploading your codebase to Axiom Risk Group LLC. Local Agent 589 models run on your computer. Cloud or API connections send requests to the provider you choose; review the actual endpoint in Providers rather than trusting a display name.
 
@@ -33,7 +33,7 @@ Supported image tools send a non-sensitive visual prompt through your selected a
 
 Enabled web tools contact target websites or search services. Optional Agent 589 model, Vulkan/CPU engine, WebView2, and in-app update downloads contact their respective hosts (including GitHub Releases for app updates), which receive ordinary connection metadata such as IP address and requested file.
 
-The website and management portal run on **Vercel** ([Vercel Privacy Notice](https://vercel.com/legal/privacy-notice)). Browser preferences (theme, decorative motion, and guide state) stay in browser storage, and the website guide matches questions locally without sending them to an AI model or server. To display current release availability on Downloads and the Release journal, the website calls its own `/api/catalog` and `/api/installer` endpoints, which proxy public GitHub release metadata server-side. Direct links to **GitHub** ([GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)) or the optional **Discord** community ([Discord Privacy Policy](https://discord.com/privacy)) connect your browser directly to those services when clicked; no Discord widget or tracking script is embedded.
+The website and management portal run on **Vercel** ([Vercel Privacy Notice](https://vercel.com/legal/privacy-notice)). Browser preferences (theme, decorative motion, and guide state) stay in browser storage, and the website guide matches questions locally without sending them to an AI model or server. To display current release availability on Downloads and the Release journal, the website calls its own `/api/catalog` and `/api/installer` endpoints, which proxy public GitHub release metadata server-side. Direct links to **GitHub** ([GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)) connect your browser directly to GitHub when clicked; no third-party tracking widgets are embedded.
 
 ## Support, retention, and deletion
 

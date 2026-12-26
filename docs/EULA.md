@@ -1,6 +1,6 @@
 # Software license
 
-Publisher license revision **4 December 2026**, current for the **0.2.42** installer. The license supplied with the particular package you obtained governs that package. This page does not retroactively amend earlier releases. Third-party licenses and mandatory rights remain applicable.
+Publisher license revision **26 December 2026**, current for the **0.2.44** installer. The license supplied with the particular package you obtained governs that package. This page does not retroactively amend earlier releases. Third-party licenses and mandatory rights remain applicable.
 
 ```text
 I.M.P.E.R.I.U.M: END USER LICENSE AGREEMENT (EULA)
@@ -11,7 +11,7 @@ Privacy and support: axiomrisksupport@gmail.com
 Company website: https://www.axiomriskgroup.com/
 Product website: https://www.imperium589.world/
 Account management: https://manage.imperium589.world/
-Revision: 2026-12-04
+Revision: 2026-12-26
 
 IMPORTANT: READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
 

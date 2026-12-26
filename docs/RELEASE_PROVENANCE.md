@@ -1,11 +1,13 @@
 # Release-note provenance
 
-This is a curated public history, prepared from the publisher's version-note records and updated on 2026-12-04. Frozen historical records retain their original dates and identities alongside the **0.2.42** release. The records are implementation notes, not proof of public upload, independent certification, or archived binary availability. Dates below are copied only from those records. Internal machine paths, QA process identities, and private signing material are not published.
+This is a curated public history, prepared from the publisher's version-note records and updated on 2026-12-26. Frozen historical records retain their original dates and identities alongside the **0.2.44** release. The records are implementation notes, not proof of public upload, independent certification, or archived binary availability. Dates below are copied only from those records. Internal machine paths, QA process identities, and private signing material are not published.
 
-The latest published installer is **0.2.42**. Previously published packages (0.2.41, 0.2.40, 0.2.36, 0.2.35, 0.2.34, 0.2.33, 0.2.32, 0.2.31, 0.2.30, 0.2.29, 0.2.28, 0.2.27, 0.2.26, 0.2.25, 0.2.24, and earlier) retain their original package bytes, notes, and scoped verification records; 0.2.37 through 0.2.39 remain recorded as prepared checkpoints, and 0.2.16 remains a source-only milestone. All four Agent 589 local models (Mini, Agent 589, Pro, and Max) remain optional in-app downloads with automatic Vulkan GPU acceleration and CPU fallback. See [Release status](RELEASE_STATUS.md) and [Downloads](DOWNLOADS.md) for distribution and verification details.
+The latest published installer is **0.2.44**. Previously published packages (0.2.43, 0.2.42, 0.2.41, 0.2.40, 0.2.36, 0.2.35, 0.2.34, 0.2.33, 0.2.32, 0.2.31, 0.2.30, 0.2.29, 0.2.28, 0.2.27, 0.2.26, 0.2.25, 0.2.24, and earlier) retain their original package bytes, notes, and scoped verification records; 0.2.37 through 0.2.39 remain recorded as prepared checkpoints, and 0.2.16 remains a source-only milestone. All four Agent 589 local models (Mini, Agent 589, Pro, and Max) remain optional in-app downloads with automatic Vulkan GPU acceleration and CPU fallback. See [Release status](RELEASE_STATUS.md) and [Downloads](DOWNLOADS.md) for distribution and verification details.
 
 | Source record | Recorded date | SHA-256 of note |
 | --- | --- | --- |
+| [v0.2.44.md](../releases/v0.2.44.md) | 2026-12-26 | `84E5668E4135D861269B1D2997B09DC6346235A33A50EF7C29BE6DECF8665E65` |
+| [v0.2.43.md](../releases/v0.2.43.md) | 2026-12-26 | `B7B45F5B4D8442FC039D1871DE5D7EF457B30DBFAB23EF88A81830EC33458DDC` |
 | [v0.2.42.md](../releases/v0.2.42.md) | 2026-12-04 | `40D37F7EFFB01C4A76E91A6274C54D8541C9CECB8A01BDEC49A185F8C74B7FE1` |
 | [v0.2.41.md](../releases/v0.2.41.md) | 2026-12-04 | `F3F56AD1CCBCC05DE8696C39D4BB814963A56893221A6B772A987020EB6630EE` |
 | [v0.2.40.md](../releases/v0.2.40.md) | 2026-12-04 | `867A78EDD722C721D5DF9DA2FFF4D1AFA111CC39D7FC54E33D6C11F6F4EE4E8A` |

@@ -1,6 +1,16 @@
 # Historical installers
 
-[Latest installer (0.2.43)](DOWNLOADS.md) is separate from these unchanged earlier packages.
+[Latest installer (0.2.44)](DOWNLOADS.md) is separate from these unchanged earlier packages.
+
+## 0.2.43: I.M.P.E.R.I.U.M_0.2.43_x64-setup.exe
+
+[Original release asset](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.43/I.M.P.E.R.I.U.M_0.2.43_x64-setup.exe) · [Original notes](../releases/v0.2.43.md) · [Original verification](RELEASE_0_2_43_STATUS.md)
+
+34,808,682 bytes · unsigned
+
+SHA-256: `4e52548d65fcc4dd8fec3a157cde535ce2d45c8bef6d131eafea104e64b0e60a`
+
+Two-pass platform security hardening, host-authorized multi-window support, Clone/Main isolation fixes, Windows npm CLI dispatch fixes, Vulkan VRAM-aware admission, Codex 401 OAuth auto-refresh, and private updater staging. Package, notes and original verification remain unchanged.
 
 ## 0.2.42: I.M.P.E.R.I.U.M_0.2.42_x64-setup.exe
 

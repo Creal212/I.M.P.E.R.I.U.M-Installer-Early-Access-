@@ -1,8 +1,8 @@
 # Hardware and Agent 589 local models
 
-The **0.2.42** installer (~33 MB) contains zero bundled model weights; all four Agent 589 local models are optional in-app downloads in **Settings → Agent 589 → Local AI**. No large portable archive is implied.
+The **0.2.44** installer (~33 MB) contains zero bundled model weights; all four Agent 589 local models are optional in-app downloads in **Settings → Agent 589 → Local AI**. No large portable archive is implied.
 
-Choose **Download & Start** on any tier. On first launch, Imperium automatically fetches the verified **llama.cpp Vulkan GPU engine** (~35 MB for NVIDIA, AMD, and Intel Arc) when a compatible GPU is detected, or falls back automatically to the verified CPU engine (with repacked AVX2/AVX-512 quantization kernels and physical-core thread sizing). On 0.2.42, starting a model also automatically upgrades older CPU-only setups onto Vulkan when a compatible GPU is available. The installer embeds the Microsoft Edge WebView2 bootstrapper if that runtime is missing. Local inference runs offline once model weights and engine files are downloaded.
+Choose **Download & Start** on any tier. On first launch, Imperium automatically fetches the verified **llama.cpp Vulkan GPU engine** (~35 MB for NVIDIA, AMD, and Intel Arc) when a compatible GPU is detected, or falls back automatically to the verified CPU engine (with repacked AVX2/AVX-512 quantization kernels and physical-core thread sizing). On 0.2.42+, starting a model also automatically upgrades older CPU-only setups onto Vulkan when a compatible GPU is available, and 0.2.43 adds VRAM-aware GPU admission, post-stop GPU cache invalidation, and cancellable startup. The installer embeds the Microsoft Edge WebView2 bootstrapper if that runtime is missing. Local inference runs offline once model weights and engine files are downloaded.
 
 | Tier | Selected model | Quantization | Download size | AI memory budget | Context window | Role |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,4 +19,4 @@ Older retained releases (0.2.15 through 0.2.39) and the legacy 0.2.15 Mini ZIP u
 
 These local models provide text and code assistance. Image, audio, and video generation require compatible cloud models/providers and enabled host tools. Skills do not add a missing engine or grant access outside the Clone. Review and test all generated code; runtime readiness is not a coding-quality certificate.
 
-[Downloads](DOWNLOADS.md) · [Exact 0.2.42 release limitations](RELEASE_0_2_42_STATUS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Downloads](DOWNLOADS.md) · [Exact 0.2.44 release limitations](RELEASE_0_2_44_STATUS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)

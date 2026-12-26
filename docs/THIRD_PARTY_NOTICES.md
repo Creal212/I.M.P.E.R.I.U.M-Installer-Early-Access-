@@ -2,9 +2,21 @@
 
 The product's proprietary terms do not override third-party licenses. Required license/attribution texts must accompany the exact package. This overview is not a complete software bill of materials or a substitute for those texts.
 
-## Current download-only installer
+## Current download-only installer (0.2.40+ / 0.2.44)
 
-From 0.2.19, all four model weights and the CPU engine are optional downloads. The installer retains the exact small Microsoft runtime dependency and required notices. Original model attribution, licensing and quality limitations remain. The following section records the unchanged older package.
+From 0.2.19 onward, all four local model weights and the local inference engine are optional in-app downloads; the compact Windows installer (~33 MB) retains only the Microsoft Edge WebView2 bootstrapper and required notices. Starting in 0.2.40 (and current in 0.2.44), the four optional **Agent 589** local Vulkan tiers use the upstream open-weight models and runtimes below:
+
+| Component | Selected artifact / attribution | License or notice |
+| --- | --- | --- |
+| Agent 589 Mini | Qwen3.5 4B (Q4_K_M GGUF), Qwen / Alibaba Cloud | Apache-2.0; original upstream model license and attribution retained. Optional in-app download (2.6 GiB). |
+| Agent 589 | Qwen3.5 9B (Q4_K_M GGUF), Qwen / Alibaba Cloud | Apache-2.0; original upstream model license and attribution retained. Optional in-app download (5.3 GiB). |
+| Agent 589 Pro | GPT-OSS 20B (MXFP4 GGUF), OpenAI | Apache-2.0; original upstream model license and attribution retained. Optional in-app download (11.3 GiB). |
+| Agent 589 Max | Qwen3-Coder 30B-A3B Instruct (Q4_K_M MoE GGUF), Qwen / Alibaba Cloud | Apache-2.0; original upstream model license and attribution retained. Optional in-app download (17.3 GiB). |
+| Local Vulkan GPU & CPU engines | llama.cpp (verified Vulkan GPU & AVX2/AVX-512 CPU releases) | MIT; original llama.cpp license, Vulkan dependency notices, and SHA-256 verification retained. Optional in-app download (~35 MB). |
+| Local syntax checks | tree-sitter and language grammars | MIT; original parser licenses and attributions retained. |
+| WebView2 & Windows runtime | Microsoft Edge WebView2 bootstrapper / Microsoft C++ runtime | Subject to applicable Microsoft terms and redistribution notices. |
+
+The app's Agent 589 tier labels do not claim authorship of the underlying open-weight models or endorsement by their publishers. Original model attribution, licensing, and quality limitations remain in effect. The following sections record the unchanged historical 0.2.18 and 0.2.15 packages.
 
 ## Historical four-tier contents for 0.2.18
 

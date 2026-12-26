@@ -2,7 +2,13 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
-## Latest published installer: 0.2.43
+## Latest published installer: 0.2.44
+
+[0.2.44: Market-readiness release: CVE upgrades, Agent 589 Clone tools, IDE diffs and shortcuts, NSIS upgrade polish](releases/v0.2.44.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_44_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
+
+Completes a full market-readiness sweep across the desktop app, Rust workspace, NSIS installer, and website/billing stack: upgrades shipped Rust and SQLite dependencies to resolve upstream CVEs, restores full tier-gated Clone coding tools to Agent 589 local models with DPAPI-sealed verified package stamps, fixes native context compaction and `vulkan-pending` GPU VRAM admission, adds core IDE keyboard shortcuts (`Ctrl+P`, `Ctrl+Shift+F`, `Ctrl+B`, `Ctrl+\``, `Ctrl+Tab`), color-highlighted unified diffs, batch Keep all / Revert all controls, unsaved-changes protection on project switch and window close, high-contrast `book-cream` fixes, fresh-install `FirstProviderGuide` navigation fixes, CDN-cached update discovery via `www.imperium589.world/api/catalog` with GitHub fallback and startup staging cleanup, NSIS upgrade defaults (`Do not uninstall`, `allowDowngrades: false`, `QuietUninstallString`, synchronized commercial EULA and legal policies), hardware trial stability without `BIOSVersion`, and clean production `dist/` bundles.
+
+## Previous published installer: 0.2.43
 
 [0.2.43: Platform-wide security hardening, agent reliability, Vulkan VRAM admission, and updater polish](releases/v0.2.43.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_43_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
 
@@ -74,7 +80,9 @@ Windows user-bound DPAPI key protection, atomic fail-closed provider storage and
 
 | Version | Recorded date | Focus | State |
 | --- | --- | --- | --- |
-| [0.2.42](releases/v0.2.42.md) | 2026-12-04 | Google sign-in window, Vulkan GPU auto-upgrade, and UI polish | Latest installer |
+| [0.2.44](releases/v0.2.44.md) | 2026-12-26 | Market-readiness release: CVE upgrades, Agent 589 Clone tools, IDE diffs and shortcuts, NSIS upgrade polish | Latest installer |
+| [0.2.43](releases/v0.2.43.md) | 2026-12-26 | Platform-wide security hardening, agent reliability, Vulkan VRAM admission, and updater polish | Historical installer |
+| [0.2.42](releases/v0.2.42.md) | 2026-12-04 | Google sign-in window, Vulkan GPU auto-upgrade, and UI polish | Historical installer |
 | [0.2.41](releases/v0.2.41.md) | 2026-12-04 | One-click Download and update installer flow | Historical installer |
 | [0.2.40](releases/v0.2.40.md) | 2026-12-04 | Agent 589 Vulkan models, multi-provider parity, Clone builder tools and Main test runner | Historical installer |
 | [0.2.36](releases/v0.2.36.md) | 2026-11-23 | Keys activate on the Imperium site and stay on this PC | Historical installer |

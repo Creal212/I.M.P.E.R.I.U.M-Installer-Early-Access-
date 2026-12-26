@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.43",
+  "latestBuiltVersion": "0.2.44",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.44",
+      "recordDate": "2026-12-26",
+      "title": "Market-readiness release: CVE upgrades, Agent 589 Clone tools, IDE diffs and shortcuts, NSIS upgrade polish",
+      "status": "published",
+      "buildState": "built",
+      "notes": "releases/v0.2.44.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.44_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.44/I.M.P.E.R.I.U.M_0.2.44_x64-setup.exe",
+          "bytes": 35084359,
+          "sha256": "aabcc4605654bc10c36ecf0d48d9ba7d5d7d78cfa34fe9d1e62525c62acc9525",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_44_STATUS.md",
+            "summary": "Completes a market-readiness sweep across the desktop app, Rust workspace, NSIS installer, and licensing stack: upgrades Rust and SQLite dependencies to resolve upstream CVEs, restores full tier-gated Clone coding tools to Agent 589 local models with DPAPI-sealed verified package stamps, fixes native context compaction and vulkan-pending GPU VRAM admission, adds core IDE shortcuts (Ctrl+P, Ctrl+Shift+F, Ctrl+B, Ctrl+Tab), color-highlighted unified diffs, batch Keep all / Revert all controls, unsaved-changes protection, book-cream high-contrast fixes, fresh-install FirstProviderGuide navigation fix, CDN-cached update discovery with GitHub fallback and startup pruning, NSIS upgrade defaults (Do not uninstall, allowDowngrades false, QuietUninstallString, synchronized commercial EULA and legal policies), hardware trial stability without BIOSVersion, and clean production dist bundles. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.43",
       "recordDate": "2026-12-26",
@@ -112,7 +140,7 @@
             "freshDevice": "not-run",
             "relocation": "not-applicable",
             "evidence": "docs/RELEASE_0_2_40_STATUS.md",
-            "summary": "Ships the four-tier Agent 589 local AI lineup (Mini, Agent 589, Pro, Max) with automatic Vulkan GPU acceleration and CPU fallback plus 32K to 64K q8_0 contexts, Google Gemini CLI subscription sign-in, built-in Perplexity API support, Studio multi-provider parity with grouped Open Source Models, Cursor-grade Clone agent editing and confined command tooling with pure-Rust patch fallbacks, and a human-only Zero-Trust Test in Main runner with host-side secret scrubbing. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+            "summary": "Ships the four-tier Agent 589 local AI lineup (Mini, Agent 589, Pro, Max) with automatic Vulkan GPU acceleration and CPU fallback plus 32K to 64K q8_0 contexts, Google Gemini CLI subscription sign-in, built-in Perplexity API support, Studio multi-provider parity with grouped Open Source Models, full multi-file Clone agent editing and confined command tooling with pure-Rust patch fallbacks, and a human-only Zero-Trust Test in Main runner with host-side secret scrubbing. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
           }
         }
       ]

@@ -2,7 +2,7 @@
 
 ## Install and start your 3-day free trial
 
-Read [Downloads](DOWNLOADS.md) for the exact **0.2.42** version, SHA-256 checksum, and signing status. A repository archive is not the app. The installer (~33 MB) targets Windows x64; suitable Windows/WebView2 support, storage, and model hardware are needed.
+Read [Downloads](DOWNLOADS.md) for the exact **0.2.44** version, SHA-256 checksum, and signing status. A repository archive is not the app. The installer (~33 MB) targets Windows x64; suitable Windows/WebView2 support, storage, and model hardware are needed.
 
 Every new Windows PC starts automatically with a one-time **3-day (72-hour) hardware-locked free trial** inside the app with no credit card required upfront. Subscribe anytime on [imperium589.world/#downloads](https://www.imperium589.world/#downloads) (Individual or Team) and enter your activation email and license key in **Settings → Application → About us & updates** (or at the activation prompt once the trial ends). Manage keys, seats, and invoices anytime via 6-digit email verification on [manage.imperium589.world](https://manage.imperium589.world/).
 
@@ -30,6 +30,6 @@ Applying a reviewed patch to Main is always an explicit human step. Applied hist
 
 - **Studio** detects every configured provider, local Agent 589 tier, and grouped Open Source Model for chat, PDF/image analysis, and downloadable deliverables without modifying your project Clone.
 - **Blueprint** develops project-scoped requirements and architecture plans before handing off to Workspace.
-- **One-click updates:** Open **Settings → Application → About us & updates**, click **Check now**, and select **Download & update** (or **Download verified installer** to save manually).
+- **One-click updates:** Open **Settings → Application → About us & updates**, click **Check now**, and select **Download & update** (stages the SHA-256-verified installer privately under `%LOCALAPPDATA%\IMPERIUM\updates\` with a 10-second graceful exit wait, or choose **Download verified installer** to save manually).
 
 Need help? See [Support](SUPPORT.md) or email [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com).
