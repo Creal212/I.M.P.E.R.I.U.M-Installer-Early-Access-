@@ -1,6 +1,16 @@
 # Historical installers
 
-[Latest installer (0.2.44)](DOWNLOADS.md) is separate from these unchanged earlier packages.
+[Latest installer (0.2.45)](DOWNLOADS.md) is separate from these unchanged earlier packages.
+
+## 0.2.44: I.M.P.E.R.I.U.M_0.2.44_x64-setup.exe
+
+[Original release asset](https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.44/I.M.P.E.R.I.U.M_0.2.44_x64-setup.exe) · [Original notes](../releases/v0.2.44.md) · [Original verification](RELEASE_0_2_44_STATUS.md)
+
+35,084,359 bytes · unsigned
+
+SHA-256: `aabcc4605654bc10c36ecf0d48d9ba7d5d7d78cfa34fe9d1e62525c62acc9525`
+
+Market-readiness sweep: Rust/SQLite CVE dependency upgrades, full Agent 589 local Clone coding tools with DPAPI verified package stamps, core IDE shortcuts and color-highlighted unified diffs, unsaved-changes protection, CDN-cached update discovery, NSIS upgrade defaults, and hardware trial stability. Package, notes and original verification remain unchanged.
 
 ## 0.2.43: I.M.P.E.R.I.U.M_0.2.43_x64-setup.exe
 

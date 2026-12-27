@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "product": "I.M.P.E.R.I.U.M",
   "repository": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-",
-  "latestBuiltVersion": "0.2.44",
+  "latestBuiltVersion": "0.2.45",
   "recordDateMeaning": "Dates reproduce the publisher's version notes; they do not establish public upload dates.",
   "releases": [
+    {
+      "version": "0.2.45",
+      "recordDate": "2026-12-27",
+      "title": "Offline IDE editor depth, OS-sandboxed Claude and Grok CLIs, Minisign updater verification, and CI/CD QA",
+      "status": "published",
+      "buildState": "built",
+      "notes": "releases/v0.2.45.md",
+      "assets": [
+        {
+          "name": "I.M.P.E.R.I.U.M_0.2.45_x64-setup.exe",
+          "kind": "installer",
+          "platform": "windows-x64",
+          "url": "https://github.com/Creal212/I.M.P.E.R.I.U.M-Installer-Early-Access-/releases/download/v0.2.45/I.M.P.E.R.I.U.M_0.2.45_x64-setup.exe",
+          "bytes": 35118287,
+          "sha256": "95bbb4810462a90acec8a69b096d26fb98282b6e92a90a04e8b23657b96c9e0b",
+          "signing": "unsigned",
+          "evaluation": {
+            "packageIntegrity": "passed",
+            "appBehavior": "partial",
+            "modelQuality": "not-qualified",
+            "freshDevice": "not-run",
+            "relocation": "not-applicable",
+            "evidence": "docs/RELEASE_0_2_45_STATUS.md",
+            "summary": "Adds 100% offline IDE editor depth (Ctrl+H Find and Replace, Ctrl+Shift+O local Symbol Outline, F12 Go to Definition, Hover signatures, Ctrl+G Go to Line, clickable Problems markers), real Windows OS-level Clone containment (Job Object process caps, scrubbed env, Clone-only boundary verification, post-turn audits) re-enabling Claude Code and Grok Build subscription CLIs alongside API keys, offline Ed25519 Minisign signature and latest.json updater verification aligned with createUpdaterArtifacts, automated Windows Release CI/CD workflow pre-wired for Azure Trusted Signing and clean-runner QA, a reproducible offline Agent 589 local benchmark harness, high-contrast Book Cream blocked .env styling, and the permanent Axiom Labs Discord community link. The 44-stage release regression passed before bundling. Unsigned manual early access; fresh-device installation is not qualified."
+          }
+        }
+      ]
+    },
     {
       "version": "0.2.44",
       "recordDate": "2026-12-26",

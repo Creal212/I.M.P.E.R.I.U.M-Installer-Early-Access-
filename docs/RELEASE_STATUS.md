@@ -1,8 +1,12 @@
 # Release status
 
-## Latest installer: 0.2.44
+## Latest installer: 0.2.45
 
-**Published unsigned early access.** Completes a market-readiness sweep across the desktop app, Rust workspace, NSIS installer, and licensing/website stack: upgrades Rust and SQLite dependencies to resolve upstream CVEs, restores full tier-gated Clone coding tools to Agent 589 local models with DPAPI-sealed verified package stamps, fixes native context compaction and `vulkan-pending` GPU VRAM admission, adds core IDE keyboard shortcuts (`Ctrl+P`, `Ctrl+Shift+F`, `Ctrl+B`, `Ctrl+\``, `Ctrl+Tab`), color-highlighted unified diffs, batch Keep all / Revert all controls, unsaved-changes protection, book-cream high-contrast fixes, fresh-install FirstProviderGuide navigation fix, CDN-cached update discovery via `www.imperium589.world/api/catalog` with GitHub fallback and startup staging cleanup, NSIS upgrade defaults (`Do not uninstall`, `allowDowngrades: false`, `QuietUninstallString`, synchronized commercial EULA and legal policies), hardware trial stability without `BIOSVersion`, and clean production `dist/` bundles. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_44_STATUS.md) · [Download](DOWNLOADS.md).
+**Published unsigned early access.** Adds 100% offline IDE editor depth (`Ctrl+H` Find & Replace, `Ctrl+Shift+O` local Symbol Outline, `F12` Go to Definition, Hover signatures, `Ctrl+G` Go to Line, clickable Problems markers), real Windows OS-level Clone containment (`cli_sandbox.rs`) re-enabling Claude Code and Grok Build subscription CLIs alongside direct API keys, offline Ed25519 Minisign `.sig` and `latest.json` updater verification, automated Windows Release CI/CD pre-wired for Azure Trusted Signing and clean-runner QA, a reproducible offline Agent 589 benchmark suite (`benchmark-agent589.mjs`), high-contrast Book Cream blocked `.env` row styling, and the permanent Axiom Labs Discord community link. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_45_STATUS.md) · [Download](DOWNLOADS.md).
+
+## Historical installer: 0.2.44
+
+**Published unsigned early access.** Completes a market-readiness sweep across the desktop app, Rust workspace, NSIS installer, and licensing/website stack: upgrades Rust and SQLite dependencies to resolve upstream CVEs, restores full tier-gated Clone coding tools to Agent 589 local models with DPAPI-sealed verified package stamps, fixes native context compaction and `vulkan-pending` GPU VRAM admission, adds core IDE keyboard shortcuts (`Ctrl+P`, `Ctrl+Shift+F`, `Ctrl+B`, `Ctrl+\``, `Ctrl+Tab`), color-highlighted unified diffs, batch Keep all / Revert all controls, unsaved-changes protection, book-cream high-contrast fixes, fresh-install FirstProviderGuide navigation fix, CDN-cached update discovery via `www.imperium589.world/api/catalog` with GitHub fallback and startup staging cleanup, NSIS upgrade defaults (`Do not uninstall`, `allowDowngrades: false`, `QuietUninstallString`, synchronized commercial EULA and legal policies), hardware trial stability without `BIOSVersion`, and clean production `dist/` bundles. The 44-stage release regression passed before bundling. Fresh-device installation and real-data upgrade were not run. [Exact evidence and limits](RELEASE_0_2_44_STATUS.md) · [Archive](INSTALLER_ARCHIVE.md).
 
 ## Historical installer: 0.2.43
 
@@ -82,7 +86,7 @@ Original installers for 0.2.15, 0.2.17, 0.2.18, 0.2.19, 0.2.20, 0.2.21, 0.2.22, 
 
 ## Legacy Mini branded refresh: 0.2.15-axiom.1
 
-**Published separate unsigned prerelease.** Exact local archive member and public-byte verification passed. Branding and offline policies updated; all original Data/model/runtime/setup and launcher bytes preserved. Primary **0.2.44** remains the recommended installer. No new app/model/launcher execution, fresh-device or relocation qualification. [Exact evidence](RELEASE_0_2_15_AXIOM_1_STATUS.md) · [Downloads](DOWNLOADS.md#mini-preconfigured-preview).
+**Published separate unsigned prerelease.** Exact local archive member and public-byte verification passed. Branding and offline policies updated; all original Data/model/runtime/setup and launcher bytes preserved. Primary **0.2.45** remains the recommended installer. No new app/model/launcher execution, fresh-device or relocation qualification. [Exact evidence](RELEASE_0_2_15_AXIOM_1_STATUS.md) · [Downloads](DOWNLOADS.md#mini-preconfigured-preview).
 
 ## Portable editions
 

@@ -1,10 +1,10 @@
 {
   "version": "pawprints-seal-v2",
-  "contentSha256": "c752067d2746c89d75c7ed35721a7b25809df4e4dfc3ec4fe81dac4779b65879",
+  "contentSha256": "b929ce5a33962477376846587fdd05714aaf28fb1c43cddfdf2c0e1174d9ab00",
   "path": "docs/HARDWARE_AND_MODELS.md",
   "signer": "MCowBQYDK2VwAyEABYmt8OOw1gzfyd5SyEOLktNY2oXLD6ybIvEUKfVlOFY",
   "displayMark": "Creal589",
-  "createdAt": "2026-12-26T17:58:52.479Z",
+  "createdAt": "2026-12-27T05:17:42.147Z",
   "repoScope": "creal212/i.m.p.e.r.i.u.m-installer-early-access-",
-  "signature": "tSrJUBQ99hQeyzbUlk3mwQSojRyswAAMVOAqIdI50uzO2yC6suD8QL3lWT2ygVTHU3YX6vR30SLqE6QCoo9-AA"
+  "signature": "EJw2iih6NnAAo80hxN7uz75vbv8STpCP3yk4LfInJBBjF3bhDnDfnE8zIuDtgozQ1VE4I0TlmIWyHAKSeR-qBA"
 }

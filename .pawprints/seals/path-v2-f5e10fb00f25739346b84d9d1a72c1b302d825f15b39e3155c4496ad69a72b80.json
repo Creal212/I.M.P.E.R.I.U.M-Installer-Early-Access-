@@ -1,0 +1,10 @@
+{
+  "version": "pawprints-seal-v2",
+  "contentSha256": "d98cb421ed7128e04e59b1ad9da311e82395becebd95bb5245dd9e1705f097f1",
+  "path": "docs/drafts/B2B_DPA_DRAFT.md",
+  "signer": "MCowBQYDK2VwAyEABYmt8OOw1gzfyd5SyEOLktNY2oXLD6ybIvEUKfVlOFY",
+  "displayMark": "Creal589",
+  "createdAt": "2026-12-27T05:17:42.169Z",
+  "repoScope": "creal212/i.m.p.e.r.i.u.m-installer-early-access-",
+  "signature": "GJX2zO88tSd_rb2cff8staO8XLg8w80JBu5Mq4CxSrtPfqAUkvIGXJFNXo1Cnqc838YxL1hzvIqDrEkytObdCg"
+}

@@ -7,7 +7,7 @@ Contact: [axiomrisksupport@gmail.com](mailto:axiomrisksupport@gmail.com)
 
 ## Scope and versions
 
-This notice covers the I.M.P.E.R.I.U.M desktop application (current release **0.2.44**), this public distribution repository, the [product website](https://www.imperium589.world/), and the buyer-only [Account & Key Management portal](https://manage.imperium589.world/). Features and controls vary by release; current releases include offline policy notices in Settings and under `resources/legal`.
+This notice covers the I.M.P.E.R.I.U.M desktop application (current release **0.2.45**), this public distribution repository, the [product website](https://www.imperium589.world/), and the buyer-only [Account & Key Management portal](https://manage.imperium589.world/). Features and controls vary by release; current releases include offline policy notices in Settings and under `resources/legal`.
 
 The local project workflow does not require uploading your codebase to Axiom Risk Group LLC. Local Agent 589 models run on your computer. Cloud or API connections send requests to the provider you choose; review the actual endpoint in Providers rather than trusting a display name.
 

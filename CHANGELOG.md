@@ -2,7 +2,13 @@
 
 Dates reproduce recorded release notes, not inferred public upload dates. Only attached official release assets are app packages.
 
-## Latest published installer: 0.2.44
+## Latest published installer: 0.2.45
+
+[0.2.45: Offline IDE editor depth, OS-sandboxed Claude and Grok CLIs, Minisign updater verification, and CI/CD QA](releases/v0.2.45.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_45_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
+
+Adds 100% offline IDE editor depth (`Ctrl+H` Find & Replace, `Ctrl+Shift+O` local Symbol Outline, `F12` Go to Definition, Hover signatures, `Ctrl+G` Go to Line, clickable Problems markers), real Windows OS-level Clone containment (`cli_sandbox.rs`) re-enabling Claude Code and Grok Build subscription CLIs alongside direct API keys, offline Ed25519 Minisign `.sig` and `latest.json` updater verification, automated Windows Release CI/CD pre-wired for Azure Trusted Signing and clean-runner QA, a reproducible offline Agent 589 benchmark suite (`benchmark-agent589.mjs`), high-contrast Book Cream blocked `.env` row styling, and the permanent Axiom Labs Discord community link (`https://discord.gg/nKqzD9DTUJ`).
+
+## Previous published installer: 0.2.44
 
 [0.2.44: Market-readiness release: CVE upgrades, Agent 589 Clone tools, IDE diffs and shortcuts, NSIS upgrade polish](releases/v0.2.44.md) · **Published unsigned early-access installer** · [Verification](docs/RELEASE_0_2_44_STATUS.md) · [Downloads](docs/DOWNLOADS.md)
 
@@ -80,7 +86,8 @@ Windows user-bound DPAPI key protection, atomic fail-closed provider storage and
 
 | Version | Recorded date | Focus | State |
 | --- | --- | --- | --- |
-| [0.2.44](releases/v0.2.44.md) | 2026-12-26 | Market-readiness release: CVE upgrades, Agent 589 Clone tools, IDE diffs and shortcuts, NSIS upgrade polish | Latest installer |
+| [0.2.45](releases/v0.2.45.md) | 2026-12-27 | Offline IDE editor depth, OS-sandboxed Claude and Grok CLIs, Minisign updater verification, and CI/CD QA | Latest installer |
+| [0.2.44](releases/v0.2.44.md) | 2026-12-26 | Market-readiness release: CVE upgrades, Agent 589 Clone tools, IDE diffs and shortcuts, NSIS upgrade polish | Historical installer |
 | [0.2.43](releases/v0.2.43.md) | 2026-12-26 | Platform-wide security hardening, agent reliability, Vulkan VRAM admission, and updater polish | Historical installer |
 | [0.2.42](releases/v0.2.42.md) | 2026-12-04 | Google sign-in window, Vulkan GPU auto-upgrade, and UI polish | Historical installer |
 | [0.2.41](releases/v0.2.41.md) | 2026-12-04 | One-click Download and update installer flow | Historical installer |

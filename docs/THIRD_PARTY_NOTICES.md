@@ -2,9 +2,9 @@
 
 The product's proprietary terms do not override third-party licenses. Required license/attribution texts must accompany the exact package. This overview is not a complete software bill of materials or a substitute for those texts.
 
-## Current download-only installer (0.2.40+ / 0.2.44)
+## Current download-only installer (0.2.40+ / 0.2.45)
 
-From 0.2.19 onward, all four local model weights and the local inference engine are optional in-app downloads; the compact Windows installer (~33 MB) retains only the Microsoft Edge WebView2 bootstrapper and required notices. Starting in 0.2.40 (and current in 0.2.44), the four optional **Agent 589** local Vulkan tiers use the upstream open-weight models and runtimes below:
+From 0.2.19 onward, all four local model weights and the local inference engine are optional in-app downloads; the compact Windows installer (~33 MB) retains only the Microsoft Edge WebView2 bootstrapper and required notices. Starting in 0.2.40 (and current in 0.2.45), the four optional **Agent 589** local Vulkan tiers use the upstream open-weight models and runtimes below:
 
 | Component | Selected artifact / attribution | License or notice |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Software license
 
-Publisher license revision **26 December 2026**, current for the **0.2.44** installer. The license supplied with the particular package you obtained governs that package. This page does not retroactively amend earlier releases. Third-party licenses and mandatory rights remain applicable.
+Publisher license revision **26 December 2026**, current for the **0.2.45** installer. The license supplied with the particular package you obtained governs that package. This page does not retroactively amend earlier releases. Third-party licenses and mandatory rights remain applicable.
 
 ```text
 I.M.P.E.R.I.U.M: END USER LICENSE AGREEMENT (EULA)
